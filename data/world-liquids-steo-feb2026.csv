@@ -1,0 +1,5 @@
+period,period_basis,period_start,period_end,world_supply_mbd,world_consumption_mbd
+2022,calendar_year,2022-01-01,2022-12-31,100.605,99.547
+2023,calendar_year,2023-01-01,2023-12-31,102.650,101.236
+2024,calendar_year,2024-01-01,2024-12-31,103.304,102.524
+2025-H1,first_half,2025-01-01,2025-06-30,104.410,102.789

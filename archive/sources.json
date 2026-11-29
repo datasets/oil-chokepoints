@@ -1,0 +1,60 @@
+{
+  "retrieved": "2026-11-29",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "file": "pages/chokepoints.html",
+      "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints",
+      "bytes": 114725,
+      "sha256": "4cc5ac83ba3ff11953af6c27c1c36d989d36f4479ee05b7224689f6d177af1fc"
+    },
+    {
+      "file": "pages/copyright.html",
+      "url": "https://www.eia.gov/about/copyrights_reuse.php",
+      "bytes": 53576,
+      "sha256": "b1ee998d2ce5b13f7a9f9839a7f07a11c881fa45a8e7adceb1bfe47877851f81"
+    },
+    {
+      "file": "xlsx/Chokepoints_FY2026_F3.xlsx",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/excel/Chokepoints_FY2026_F3.xlsx",
+      "bytes": 36427,
+      "sha256": "396aeb7a84961a8f43e26a1436728fe817212eb46e9c7cc4da7eafda0000a7a5"
+    },
+    {
+      "file": "xlsx/Chokepoints_FY2026_F5.xlsx",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/excel/Chokepoints_FY2026_F5.xlsx",
+      "bytes": 35504,
+      "sha256": "b40060ec24a3e9ac4a4878531265ca4949af6af43b4556f36abbc8e43263d0dc"
+    },
+    {
+      "file": "xlsx/Chokepoints_FY2026_F7.xlsx",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/excel/Chokepoints_FY2026_F7.xlsx",
+      "bytes": 43524,
+      "sha256": "14c40eba563fcb67e501c7305863f69ed5f122f664f1a94edd5727954f3d75b3"
+    },
+    {
+      "file": "xlsx/Chokepoints_FY2026_F9.xlsx",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/excel/Chokepoints_FY2026_F9.xlsx",
+      "bytes": 42429,
+      "sha256": "c4ff8cf972114f13fb9492e08ea39f7fe896cc0d7af14ef68a7eb134db97fbd4"
+    },
+    {
+      "file": "xlsx/Chokepoints_FY2026_F11.xlsx",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/excel/Chokepoints_FY2026_F11.xlsx",
+      "bytes": 35144,
+      "sha256": "b345a9703a6357b9ba4ab5ad602121debb5148a88ffdd9fa84ed0791ebfa80a4"
+    },
+    {
+      "file": "xlsx/Chokepoints_FY2026_F14.xlsx",
+      "url": "https://www.eia.gov/international/content/analysis/special_topics/World_Oil_Transit_Chokepoints/excel/Chokepoints_FY2026_F14.xlsx",
+      "bytes": 36361,
+      "sha256": "4821ff009bc4811097b1541ead189c539924ae8b10802aed3580d72fdad4bf9f"
+    },
+    {
+      "file": "steo/Feb26_base.xlsx",
+      "url": "https://www.eia.gov/outlooks/steo/archives/Feb26_base.xlsx",
+      "bytes": 1058803,
+      "sha256": "6137d255d2d794a8862b96b5234a33f8a3e52d2633dff546c82e511fb85847d8"
+    }
+  ]
+}

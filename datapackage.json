@@ -1,0 +1,114 @@
+{
+  "name": "oil-chokepoints",
+  "title": "Oil and LNG Flows Through World Maritime Chokepoints (EIA), 2020-2025",
+  "description": "How much oil and liquefied natural gas (LNG) passes through the world's maritime chokepoints, from the US Energy Information Administration's World Oil Transit Chokepoints analysis (edition last updated 3 March 2026): yearly flows from 2020 to the first half of 2025 through the Strait of Malacca, the Strait of Hormuz, the Suez Canal and SUMED Pipeline, the Bab el-Mandeb Strait, the Danish Straits (and Kiel Canal), the Turkish Straits (Bosporus and Dardanelles), the Panama Canal (fiscal years) and around the Cape of Good Hope, split into crude oil and condensate and petroleum products, with LNG where EIA gives it; crude oil flows by country of origin and destination for six of these routes; and world petroleum liquids supply and consumption from EIA's February 2026 Short-Term Energy Outlook, the edition the report uses. Oil in million barrels per day, LNG in billion cubic feet per day. Source: US Energy Information Administration (EIA).",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: work of the US federal government. EIA: \"U.S. government publications are in the public domain and are not subject to copyright protection. You may use and/or distribute any of our data, files, databases, reports, graphs, charts, and other information products that are on our website\". EIA asks for an acknowledgment that includes the publication date.",
+      "path": "https://www.eia.gov/about/copyrights_reuse.php"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Energy Information Administration, World Oil Transit Chokepoints (last updated 3 March 2026), Tables 1-8 and figure data for Figures 3, 5, 7, 9, 11 and 14",
+      "path": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+    },
+    {
+      "title": "US Energy Information Administration, Short-Term Energy Outlook, February 2026, Table 3a (World Petroleum and Other Liquid Fuels Production, Consumption, and Inventories), archived edition",
+      "path": "https://www.eia.gov/outlooks/steo/archives/Feb26_base.xlsx"
+    }
+  ],
+  "upkeep": { "mode": "frozen", "snapshot": "2026-11-29" },
+  "resources": [
+    {
+      "path": "data/chokepoint-flows.csv",
+      "name": "chokepoint-flows",
+      "title": "Oil and LNG flows by chokepoint, product and period (EIA Tables 1-8)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "route", "type": "string", "description": "Chokepoint or route, as EIA names it: Strait of Malacca, Strait of Hormuz, Suez Canal and SUMED Pipeline (oil), Suez Canal (LNG), Bab el-Mandeb Strait, Danish Straits (excluding the Kiel Canal), Kiel Canal, Bosporus Strait, Dardanelles Strait, Panama Canal (with southbound and northbound rows), Trans-Panama Pipeline, Cape of Good Hope (not a chokepoint; a major route around them). Two world rows from Table 1: World maritime oil trade and World total oil supply." },
+          { "name": "period", "type": "string", "description": "Calendar year (2020-2024), 2025-H1 (first half of 2025, January-June), or FYyyyy for the Panama Canal fiscal year ending 30 September of that year. The Trans-Panama Pipeline is by calendar year (2020-2025)." },
+          { "name": "period_basis", "type": "string", "description": "calendar_year, first_half or fiscal_year." },
+          { "name": "period_start", "type": "date", "description": "First day of the period." },
+          { "name": "period_end", "type": "date", "description": "Last day of the period." },
+          { "name": "product", "type": "string", "description": "total_oil (crude oil and petroleum products together; EIA's 'total oil flows'), crude_oil_and_condensate, petroleum_products, lng (liquefied natural gas); for the Panama Canal tables EIA's own split: crude_oil and refined_products." },
+          { "name": "value", "type": "number", "description": "Average daily flow over the period, as printed by EIA (one decimal), in the unit given. Empty where EIA prints '<0.1' (see value_note)." },
+          { "name": "value_note", "type": "string", "description": "'less than 0.1' where EIA prints <0.1; empty otherwise." },
+          { "name": "unit", "type": "string", "description": "million_barrels_per_day (oil) or billion_cubic_feet_per_day (LNG)." },
+          { "name": "eia_table", "type": "string", "description": "The table in EIA's report the value is from (Table 1 for the world rows; Tables 2-8 for each route)." }
+        ],
+        "primaryKey": ["route", "period", "product"]
+      }
+    },
+    {
+      "path": "data/crude-by-origin-destination.csv",
+      "name": "crude-by-origin-destination",
+      "title": "Crude oil and condensate through six routes, by origin and by destination (EIA figure data)",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "route", "type": "string", "description": "Strait of Malacca (Figure 3), Strait of Hormuz (Figure 5), Suez Canal and SUMED Pipeline (Figure 7), Danish Straits (Figure 9), Dardanelles Strait (Figure 11) or Cape of Good Hope (Figure 14)." },
+          { "name": "breakdown", "type": "string", "description": "origin (exporting country or region) or destination (importing country or region). The two breakdowns each split the same total." },
+          { "name": "country_or_region", "type": "string", "description": "Country or group exactly as labelled by EIA (for example 'other Asia & Oceania', 'other'). Groups differ between routes." },
+          { "name": "period", "type": "string", "description": "Calendar year (2020-2024) or 2025-H1 (January-June 2025)." },
+          { "name": "period_basis", "type": "string", "description": "calendar_year or first_half." },
+          { "name": "period_start", "type": "date", "description": "First day of the period." },
+          { "name": "period_end", "type": "date", "description": "Last day of the period." },
+          { "name": "crude_mbd", "type": "number", "description": "Crude oil and condensate, average million barrels per day, from EIA's figure-data spreadsheet, rounded here to 4 decimals (EIA's sheets carry more digits than the estimates support). EIA dates flows by loading date." },
+          { "name": "eia_figure", "type": "string", "description": "The figure in EIA's report the values are from." }
+        ],
+        "primaryKey": ["route", "breakdown", "country_or_region", "period"]
+      }
+    },
+    {
+      "path": "data/world-liquids-steo-feb2026.csv",
+      "name": "world-liquids-steo-feb2026",
+      "title": "World petroleum and other liquids supply and consumption, EIA STEO February 2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          { "name": "period", "type": "string", "description": "2022, 2023, 2024 or 2025-H1 (January-June 2025): the periods the chokepoint tables share with this STEO edition, whose monthly table starts in January 2022." },
+          { "name": "period_basis", "type": "string", "description": "calendar_year or first_half." },
+          { "name": "period_start", "type": "date", "description": "First day of the period." },
+          { "name": "period_end", "type": "date", "description": "Last day of the period." },
+          { "name": "world_supply_mbd", "type": "number", "description": "World total production of petroleum and other liquids (STEO series papr_world), million barrels per day: average of EIA's monthly values weighted by days in the month, calculated for this dataset. Rounded to one decimal it equals 'World total oil supply' in the chokepoints report's Table 1." },
+          { "name": "world_consumption_mbd", "type": "number", "description": "World total consumption of petroleum and other liquids (STEO series patc_world), million barrels per day: day-weighted average of EIA's monthly values, calculated for this dataset. This is the consumption EIA's report cites (STEO, February 2026) for Hormuz's share of world consumption." }
+        ],
+        "primaryKey": ["period"]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "chokepoint-oil-1h25",
+      "title": "Oil through world chokepoints, first half of 2025, million barrels per day",
+      "resources": ["chokepoint-flows"],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          { "filter": "datum.period == '2025-H1' && datum.product != 'total_oil' && datum.product != 'lng' && indexOf(['Strait of Malacca', 'Strait of Hormuz', 'Cape of Good Hope', 'Suez Canal and SUMED Pipeline', 'Danish Straits', 'Bab el-Mandeb Strait', 'Dardanelles Strait'], datum.route) >= 0" },
+          { "calculate": "datum.product == 'crude_oil_and_condensate' ? 'Crude oil and condensate' : 'Petroleum products'", "as": "Product" }
+        ],
+        "mark": "bar",
+        "encoding": {
+          "y": { "field": "route", "type": "nominal", "sort": ["Strait of Malacca", "Strait of Hormuz", "Cape of Good Hope", "Suez Canal and SUMED Pipeline", "Danish Straits", "Bab el-Mandeb Strait", "Dardanelles Strait"], "axis": { "title": null } },
+          "x": { "field": "value", "type": "quantitative", "stack": "zero", "axis": { "title": "Million barrels per day" } },
+          "color": { "field": "Product", "type": "nominal", "title": null },
+          "tooltip": [
+            { "field": "route", "type": "nominal" },
+            { "field": "Product", "type": "nominal" },
+            { "field": "value", "type": "quantitative", "format": ".1f" }
+          ]
+        }
+      }
+    }
+  ]
+}

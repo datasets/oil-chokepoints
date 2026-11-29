@@ -1,0 +1,637 @@
+route,breakdown,country_or_region,period,period_basis,period_start,period_end,crude_mbd,eia_figure
+Strait of Malacca,origin,Saudi Arabia,2020,calendar_year,2020-01-01,2020-12-31,4.3743,Figure 3
+Strait of Malacca,origin,Saudi Arabia,2021,calendar_year,2021-01-01,2021-12-31,4.3769,Figure 3
+Strait of Malacca,origin,Saudi Arabia,2022,calendar_year,2022-01-01,2022-12-31,4.6564,Figure 3
+Strait of Malacca,origin,Saudi Arabia,2023,calendar_year,2023-01-01,2023-12-31,4.4863,Figure 3
+Strait of Malacca,origin,Saudi Arabia,2024,calendar_year,2024-01-01,2024-12-31,4.1699,Figure 3
+Strait of Malacca,origin,Saudi Arabia,2025-H1,first_half,2025-01-01,2025-06-30,4.2242,Figure 3
+Strait of Malacca,origin,United Arab Emirates,2020,calendar_year,2020-01-01,2020-12-31,1.9484,Figure 3
+Strait of Malacca,origin,United Arab Emirates,2021,calendar_year,2021-01-01,2021-12-31,1.9686,Figure 3
+Strait of Malacca,origin,United Arab Emirates,2022,calendar_year,2022-01-01,2022-12-31,2.5061,Figure 3
+Strait of Malacca,origin,United Arab Emirates,2023,calendar_year,2023-01-01,2023-12-31,2.6065,Figure 3
+Strait of Malacca,origin,United Arab Emirates,2024,calendar_year,2024-01-01,2024-12-31,2.5825,Figure 3
+Strait of Malacca,origin,United Arab Emirates,2025-H1,first_half,2025-01-01,2025-06-30,2.4639,Figure 3
+Strait of Malacca,origin,Iraq,2020,calendar_year,2020-01-01,2020-12-31,1.5573,Figure 3
+Strait of Malacca,origin,Iraq,2021,calendar_year,2021-01-01,2021-12-31,1.3252,Figure 3
+Strait of Malacca,origin,Iraq,2022,calendar_year,2022-01-01,2022-12-31,1.4740,Figure 3
+Strait of Malacca,origin,Iraq,2023,calendar_year,2023-01-01,2023-12-31,1.5784,Figure 3
+Strait of Malacca,origin,Iraq,2024,calendar_year,2024-01-01,2024-12-31,1.6441,Figure 3
+Strait of Malacca,origin,Iraq,2025-H1,first_half,2025-01-01,2025-06-30,1.8270,Figure 3
+Strait of Malacca,origin,Iran,2020,calendar_year,2020-01-01,2020-12-31,0.2935,Figure 3
+Strait of Malacca,origin,Iran,2021,calendar_year,2021-01-01,2021-12-31,0.6594,Figure 3
+Strait of Malacca,origin,Iran,2022,calendar_year,2022-01-01,2022-12-31,0.7866,Figure 3
+Strait of Malacca,origin,Iran,2023,calendar_year,2023-01-01,2023-12-31,1.1327,Figure 3
+Strait of Malacca,origin,Iran,2024,calendar_year,2024-01-01,2024-12-31,1.3959,Figure 3
+Strait of Malacca,origin,Iran,2025-H1,first_half,2025-01-01,2025-06-30,1.6022,Figure 3
+Strait of Malacca,origin,Kuwait,2020,calendar_year,2020-01-01,2020-12-31,1.5000,Figure 3
+Strait of Malacca,origin,Kuwait,2021,calendar_year,2021-01-01,2021-12-31,1.4117,Figure 3
+Strait of Malacca,origin,Kuwait,2022,calendar_year,2022-01-01,2022-12-31,1.4900,Figure 3
+Strait of Malacca,origin,Kuwait,2023,calendar_year,2023-01-01,2023-12-31,1.2692,Figure 3
+Strait of Malacca,origin,Kuwait,2024,calendar_year,2024-01-01,2024-12-31,1.0369,Figure 3
+Strait of Malacca,origin,Kuwait,2025-H1,first_half,2025-01-01,2025-06-30,1.1200,Figure 3
+Strait of Malacca,origin,Oman,2020,calendar_year,2020-01-01,2020-12-31,0.7405,Figure 3
+Strait of Malacca,origin,Oman,2021,calendar_year,2021-01-01,2021-12-31,0.7981,Figure 3
+Strait of Malacca,origin,Oman,2022,calendar_year,2022-01-01,2022-12-31,0.8279,Figure 3
+Strait of Malacca,origin,Oman,2023,calendar_year,2023-01-01,2023-12-31,0.8889,Figure 3
+Strait of Malacca,origin,Oman,2024,calendar_year,2024-01-01,2024-12-31,0.8670,Figure 3
+Strait of Malacca,origin,Oman,2025-H1,first_half,2025-01-01,2025-06-30,0.8717,Figure 3
+Strait of Malacca,origin,other Middle East,2020,calendar_year,2020-01-01,2020-12-31,0.7209,Figure 3
+Strait of Malacca,origin,other Middle East,2021,calendar_year,2021-01-01,2021-12-31,0.6369,Figure 3
+Strait of Malacca,origin,other Middle East,2022,calendar_year,2022-01-01,2022-12-31,0.6197,Figure 3
+Strait of Malacca,origin,other Middle East,2023,calendar_year,2023-01-01,2023-12-31,0.6308,Figure 3
+Strait of Malacca,origin,other Middle East,2024,calendar_year,2024-01-01,2024-12-31,0.6008,Figure 3
+Strait of Malacca,origin,other Middle East,2025-H1,first_half,2025-01-01,2025-06-30,0.5834,Figure 3
+Strait of Malacca,origin,United States,2020,calendar_year,2020-01-01,2020-12-31,0.7230,Figure 3
+Strait of Malacca,origin,United States,2021,calendar_year,2021-01-01,2021-12-31,0.5906,Figure 3
+Strait of Malacca,origin,United States,2022,calendar_year,2022-01-01,2022-12-31,0.7962,Figure 3
+Strait of Malacca,origin,United States,2023,calendar_year,2023-01-01,2023-12-31,1.0744,Figure 3
+Strait of Malacca,origin,United States,2024,calendar_year,2024-01-01,2024-12-31,0.8993,Figure 3
+Strait of Malacca,origin,United States,2025-H1,first_half,2025-01-01,2025-06-30,0.8483,Figure 3
+Strait of Malacca,origin,Brazil,2020,calendar_year,2020-01-01,2020-12-31,0.8493,Figure 3
+Strait of Malacca,origin,Brazil,2021,calendar_year,2021-01-01,2021-12-31,0.5949,Figure 3
+Strait of Malacca,origin,Brazil,2022,calendar_year,2022-01-01,2022-12-31,0.5052,Figure 3
+Strait of Malacca,origin,Brazil,2023,calendar_year,2023-01-01,2023-12-31,0.6714,Figure 3
+Strait of Malacca,origin,Brazil,2024,calendar_year,2024-01-01,2024-12-31,0.6708,Figure 3
+Strait of Malacca,origin,Brazil,2025-H1,first_half,2025-01-01,2025-06-30,0.8022,Figure 3
+Strait of Malacca,origin,other Americas,2020,calendar_year,2020-01-01,2020-12-31,0.4311,Figure 3
+Strait of Malacca,origin,other Americas,2021,calendar_year,2021-01-01,2021-12-31,0.3553,Figure 3
+Strait of Malacca,origin,other Americas,2022,calendar_year,2022-01-01,2022-12-31,0.4332,Figure 3
+Strait of Malacca,origin,other Americas,2023,calendar_year,2023-01-01,2023-12-31,0.3819,Figure 3
+Strait of Malacca,origin,other Americas,2024,calendar_year,2024-01-01,2024-12-31,0.2948,Figure 3
+Strait of Malacca,origin,other Americas,2025-H1,first_half,2025-01-01,2025-06-30,0.3569,Figure 3
+Strait of Malacca,origin,Russia,2020,calendar_year,2020-01-01,2020-12-31,0.2186,Figure 3
+Strait of Malacca,origin,Russia,2021,calendar_year,2021-01-01,2021-12-31,0.0812,Figure 3
+Strait of Malacca,origin,Russia,2022,calendar_year,2022-01-01,2022-12-31,0.2524,Figure 3
+Strait of Malacca,origin,Russia,2023,calendar_year,2023-01-01,2023-12-31,0.5258,Figure 3
+Strait of Malacca,origin,Russia,2024,calendar_year,2024-01-01,2024-12-31,0.2808,Figure 3
+Strait of Malacca,origin,Russia,2025-H1,first_half,2025-01-01,2025-06-30,0.3611,Figure 3
+Strait of Malacca,origin,other,2020,calendar_year,2020-01-01,2020-12-31,3.0286,Figure 3
+Strait of Malacca,origin,other,2021,calendar_year,2021-01-01,2021-12-31,2.6484,Figure 3
+Strait of Malacca,origin,other,2022,calendar_year,2022-01-01,2022-12-31,1.9775,Figure 3
+Strait of Malacca,origin,other,2023,calendar_year,2023-01-01,2023-12-31,1.8115,Figure 3
+Strait of Malacca,origin,other,2024,calendar_year,2024-01-01,2024-12-31,1.4606,Figure 3
+Strait of Malacca,origin,other,2025-H1,first_half,2025-01-01,2025-06-30,1.5742,Figure 3
+Strait of Malacca,destination,China,2020,calendar_year,2020-01-01,2020-12-31,8.0367,Figure 3
+Strait of Malacca,destination,China,2021,calendar_year,2021-01-01,2021-12-31,7.1887,Figure 3
+Strait of Malacca,destination,China,2022,calendar_year,2022-01-01,2022-12-31,7.2027,Figure 3
+Strait of Malacca,destination,China,2023,calendar_year,2023-01-01,2023-12-31,8.0014,Figure 3
+Strait of Malacca,destination,China,2024,calendar_year,2024-01-01,2024-12-31,7.4763,Figure 3
+Strait of Malacca,destination,China,2025-H1,first_half,2025-01-01,2025-06-30,7.9086,Figure 3
+Strait of Malacca,destination,South Korea,2020,calendar_year,2020-01-01,2020-12-31,2.3456,Figure 3
+Strait of Malacca,destination,South Korea,2021,calendar_year,2021-01-01,2021-12-31,2.0621,Figure 3
+Strait of Malacca,destination,South Korea,2022,calendar_year,2022-01-01,2022-12-31,2.4095,Figure 3
+Strait of Malacca,destination,South Korea,2023,calendar_year,2023-01-01,2023-12-31,2.4509,Figure 3
+Strait of Malacca,destination,South Korea,2024,calendar_year,2024-01-01,2024-12-31,2.3488,Figure 3
+Strait of Malacca,destination,South Korea,2025-H1,first_half,2025-01-01,2025-06-30,2.4370,Figure 3
+Strait of Malacca,destination,Japan,2020,calendar_year,2020-01-01,2020-12-31,2.2718,Figure 3
+Strait of Malacca,destination,Japan,2021,calendar_year,2021-01-01,2021-12-31,2.2750,Figure 3
+Strait of Malacca,destination,Japan,2022,calendar_year,2022-01-01,2022-12-31,2.4893,Figure 3
+Strait of Malacca,destination,Japan,2023,calendar_year,2023-01-01,2023-12-31,2.2964,Figure 3
+Strait of Malacca,destination,Japan,2024,calendar_year,2024-01-01,2024-12-31,2.1335,Figure 3
+Strait of Malacca,destination,Japan,2025-H1,first_half,2025-01-01,2025-06-30,2.1123,Figure 3
+Strait of Malacca,destination,Singapore,2020,calendar_year,2020-01-01,2020-12-31,0.7787,Figure 3
+Strait of Malacca,destination,Singapore,2021,calendar_year,2021-01-01,2021-12-31,0.8627,Figure 3
+Strait of Malacca,destination,Singapore,2022,calendar_year,2022-01-01,2022-12-31,0.8686,Figure 3
+Strait of Malacca,destination,Singapore,2023,calendar_year,2023-01-01,2023-12-31,0.8365,Figure 3
+Strait of Malacca,destination,Singapore,2024,calendar_year,2024-01-01,2024-12-31,0.8501,Figure 3
+Strait of Malacca,destination,Singapore,2025-H1,first_half,2025-01-01,2025-06-30,0.8308,Figure 3
+Strait of Malacca,destination,Taiwan,2020,calendar_year,2020-01-01,2020-12-31,0.6579,Figure 3
+Strait of Malacca,destination,Taiwan,2021,calendar_year,2021-01-01,2021-12-31,0.7179,Figure 3
+Strait of Malacca,destination,Taiwan,2022,calendar_year,2022-01-01,2022-12-31,0.7125,Figure 3
+Strait of Malacca,destination,Taiwan,2023,calendar_year,2023-01-01,2023-12-31,0.7037,Figure 3
+Strait of Malacca,destination,Taiwan,2024,calendar_year,2024-01-01,2024-12-31,0.6934,Figure 3
+Strait of Malacca,destination,Taiwan,2025-H1,first_half,2025-01-01,2025-06-30,0.7617,Figure 3
+Strait of Malacca,destination,Thailand,2020,calendar_year,2020-01-01,2020-12-31,0.6236,Figure 3
+Strait of Malacca,destination,Thailand,2021,calendar_year,2021-01-01,2021-12-31,0.6212,Figure 3
+Strait of Malacca,destination,Thailand,2022,calendar_year,2022-01-01,2022-12-31,0.7412,Figure 3
+Strait of Malacca,destination,Thailand,2023,calendar_year,2023-01-01,2023-12-31,0.7054,Figure 3
+Strait of Malacca,destination,Thailand,2024,calendar_year,2024-01-01,2024-12-31,0.6701,Figure 3
+Strait of Malacca,destination,Thailand,2025-H1,first_half,2025-01-01,2025-06-30,0.6995,Figure 3
+Strait of Malacca,destination,other Asia & Oceania,2020,calendar_year,2020-01-01,2020-12-31,1.1306,Figure 3
+Strait of Malacca,destination,other Asia & Oceania,2021,calendar_year,2021-01-01,2021-12-31,0.9898,Figure 3
+Strait of Malacca,destination,other Asia & Oceania,2022,calendar_year,2022-01-01,2022-12-31,1.2597,Figure 3
+Strait of Malacca,destination,other Asia & Oceania,2023,calendar_year,2023-01-01,2023-12-31,1.5437,Figure 3
+Strait of Malacca,destination,other Asia & Oceania,2024,calendar_year,2024-01-01,2024-12-31,1.3184,Figure 3
+Strait of Malacca,destination,other Asia & Oceania,2025-H1,first_half,2025-01-01,2025-06-30,1.5319,Figure 3
+Strait of Malacca,destination,United States,2020,calendar_year,2020-01-01,2020-12-31,0.2562,Figure 3
+Strait of Malacca,destination,United States,2021,calendar_year,2021-01-01,2021-12-31,0.3593,Figure 3
+Strait of Malacca,destination,United States,2022,calendar_year,2022-01-01,2022-12-31,0.3948,Figure 3
+Strait of Malacca,destination,United States,2023,calendar_year,2023-01-01,2023-12-31,0.3669,Figure 3
+Strait of Malacca,destination,United States,2024,calendar_year,2024-01-01,2024-12-31,0.2616,Figure 3
+Strait of Malacca,destination,United States,2025-H1,first_half,2025-01-01,2025-06-30,0.2357,Figure 3
+Strait of Malacca,destination,other,2020,calendar_year,2020-01-01,2020-12-31,0.2843,Figure 3
+Strait of Malacca,destination,other,2021,calendar_year,2021-01-01,2021-12-31,0.3704,Figure 3
+Strait of Malacca,destination,other,2022,calendar_year,2022-01-01,2022-12-31,0.2469,Figure 3
+Strait of Malacca,destination,other,2023,calendar_year,2023-01-01,2023-12-31,0.1529,Figure 3
+Strait of Malacca,destination,other,2024,calendar_year,2024-01-01,2024-12-31,0.1510,Figure 3
+Strait of Malacca,destination,other,2025-H1,first_half,2025-01-01,2025-06-30,0.1175,Figure 3
+Strait of Hormuz,origin,Saudi Arabia,2020,calendar_year,2020-01-01,2020-12-31,6.2621,Figure 5
+Strait of Hormuz,origin,Saudi Arabia,2021,calendar_year,2021-01-01,2021-12-31,6.3828,Figure 5
+Strait of Hormuz,origin,Saudi Arabia,2022,calendar_year,2022-01-01,2022-12-31,6.9404,Figure 5
+Strait of Hormuz,origin,Saudi Arabia,2023,calendar_year,2023-01-01,2023-12-31,6.2993,Figure 5
+Strait of Hormuz,origin,Saudi Arabia,2024,calendar_year,2024-01-01,2024-12-31,5.5884,Figure 5
+Strait of Hormuz,origin,Saudi Arabia,2025-H1,first_half,2025-01-01,2025-06-30,5.5530,Figure 5
+Strait of Hormuz,origin,Iraq,2020,calendar_year,2020-01-01,2020-12-31,2.8849,Figure 5
+Strait of Hormuz,origin,Iraq,2021,calendar_year,2021-01-01,2021-12-31,2.8651,Figure 5
+Strait of Hormuz,origin,Iraq,2022,calendar_year,2022-01-01,2022-12-31,3.2107,Figure 5
+Strait of Hormuz,origin,Iraq,2023,calendar_year,2023-01-01,2023-12-31,3.2564,Figure 5
+Strait of Hormuz,origin,Iraq,2024,calendar_year,2024-01-01,2024-12-31,3.2653,Figure 5
+Strait of Hormuz,origin,Iraq,2025-H1,first_half,2025-01-01,2025-06-30,3.2847,Figure 5
+Strait of Hormuz,origin,United Arab Emirates,2020,calendar_year,2020-01-01,2020-12-31,2.0282,Figure 5
+Strait of Hormuz,origin,United Arab Emirates,2021,calendar_year,2021-01-01,2021-12-31,1.9821,Figure 5
+Strait of Hormuz,origin,United Arab Emirates,2022,calendar_year,2022-01-01,2022-12-31,2.4832,Figure 5
+Strait of Hormuz,origin,United Arab Emirates,2023,calendar_year,2023-01-01,2023-12-31,2.3450,Figure 5
+Strait of Hormuz,origin,United Arab Emirates,2024,calendar_year,2024-01-01,2024-12-31,2.1970,Figure 5
+Strait of Hormuz,origin,United Arab Emirates,2025-H1,first_half,2025-01-01,2025-06-30,2.0523,Figure 5
+Strait of Hormuz,origin,Iran,2020,calendar_year,2020-01-01,2020-12-31,0.4324,Figure 5
+Strait of Hormuz,origin,Iran,2021,calendar_year,2021-01-01,2021-12-31,0.8343,Figure 5
+Strait of Hormuz,origin,Iran,2022,calendar_year,2022-01-01,2022-12-31,0.9853,Figure 5
+Strait of Hormuz,origin,Iran,2023,calendar_year,2023-01-01,2023-12-31,1.4844,Figure 5
+Strait of Hormuz,origin,Iran,2024,calendar_year,2024-01-01,2024-12-31,1.4552,Figure 5
+Strait of Hormuz,origin,Iran,2025-H1,first_half,2025-01-01,2025-06-30,1.5942,Figure 5
+Strait of Hormuz,origin,Kuwait,2020,calendar_year,2020-01-01,2020-12-31,1.8662,Figure 5
+Strait of Hormuz,origin,Kuwait,2021,calendar_year,2021-01-01,2021-12-31,1.8154,Figure 5
+Strait of Hormuz,origin,Kuwait,2022,calendar_year,2022-01-01,2022-12-31,1.8465,Figure 5
+Strait of Hormuz,origin,Kuwait,2023,calendar_year,2023-01-01,2023-12-31,1.6210,Figure 5
+Strait of Hormuz,origin,Kuwait,2024,calendar_year,2024-01-01,2024-12-31,1.3841,Figure 5
+Strait of Hormuz,origin,Kuwait,2025-H1,first_half,2025-01-01,2025-06-30,1.4900,Figure 5
+Strait of Hormuz,origin,Qatar,2020,calendar_year,2020-01-01,2020-12-31,0.7692,Figure 5
+Strait of Hormuz,origin,Qatar,2021,calendar_year,2021-01-01,2021-12-31,0.6602,Figure 5
+Strait of Hormuz,origin,Qatar,2022,calendar_year,2022-01-01,2022-12-31,0.6539,Figure 5
+Strait of Hormuz,origin,Qatar,2023,calendar_year,2023-01-01,2023-12-31,0.6921,Figure 5
+Strait of Hormuz,origin,Qatar,2024,calendar_year,2024-01-01,2024-12-31,0.6550,Figure 5
+Strait of Hormuz,origin,Qatar,2025-H1,first_half,2025-01-01,2025-06-30,0.6627,Figure 5
+Strait of Hormuz,origin,other,2020,calendar_year,2020-01-01,2020-12-31,0.1576,Figure 5
+Strait of Hormuz,origin,other,2021,calendar_year,2021-01-01,2021-12-31,0.1128,Figure 5
+Strait of Hormuz,origin,other,2022,calendar_year,2022-01-01,2022-12-31,0.1176,Figure 5
+Strait of Hormuz,origin,other,2023,calendar_year,2023-01-01,2023-12-31,0.1142,Figure 5
+Strait of Hormuz,origin,other,2024,calendar_year,2024-01-01,2024-12-31,0.0945,Figure 5
+Strait of Hormuz,origin,other,2025-H1,first_half,2025-01-01,2025-06-30,0.1094,Figure 5
+Strait of Hormuz,destination,China,2020,calendar_year,2020-01-01,2020-12-31,4.1333,Figure 5
+Strait of Hormuz,destination,China,2021,calendar_year,2021-01-01,2021-12-31,4.2990,Figure 5
+Strait of Hormuz,destination,China,2022,calendar_year,2022-01-01,2022-12-31,4.6355,Figure 5
+Strait of Hormuz,destination,China,2023,calendar_year,2023-01-01,2023-12-31,5.1102,Figure 5
+Strait of Hormuz,destination,China,2024,calendar_year,2024-01-01,2024-12-31,4.9278,Figure 5
+Strait of Hormuz,destination,China,2025-H1,first_half,2025-01-01,2025-06-30,5.3997,Figure 5
+Strait of Hormuz,destination,India,2020,calendar_year,2020-01-01,2020-12-31,2.2462,Figure 5
+Strait of Hormuz,destination,India,2021,calendar_year,2021-01-01,2021-12-31,2.3293,Figure 5
+Strait of Hormuz,destination,India,2022,calendar_year,2022-01-01,2022-12-31,2.4460,Figure 5
+Strait of Hormuz,destination,India,2023,calendar_year,2023-01-01,2023-12-31,1.9991,Figure 5
+Strait of Hormuz,destination,India,2024,calendar_year,2024-01-01,2024-12-31,1.9210,Figure 5
+Strait of Hormuz,destination,India,2025-H1,first_half,2025-01-01,2025-06-30,2.0488,Figure 5
+Strait of Hormuz,destination,South Korea,2020,calendar_year,2020-01-01,2020-12-31,1.7233,Figure 5
+Strait of Hormuz,destination,South Korea,2021,calendar_year,2021-01-01,2021-12-31,1.4763,Figure 5
+Strait of Hormuz,destination,South Korea,2022,calendar_year,2022-01-01,2022-12-31,1.7526,Figure 5
+Strait of Hormuz,destination,South Korea,2023,calendar_year,2023-01-01,2023-12-31,1.8539,Figure 5
+Strait of Hormuz,destination,South Korea,2024,calendar_year,2024-01-01,2024-12-31,1.8159,Figure 5
+Strait of Hormuz,destination,South Korea,2025-H1,first_half,2025-01-01,2025-06-30,1.7473,Figure 5
+Strait of Hormuz,destination,Japan,2020,calendar_year,2020-01-01,2020-12-31,1.9848,Figure 5
+Strait of Hormuz,destination,Japan,2021,calendar_year,2021-01-01,2021-12-31,1.8946,Figure 5
+Strait of Hormuz,destination,Japan,2022,calendar_year,2022-01-01,2022-12-31,2.1395,Figure 5
+Strait of Hormuz,destination,Japan,2023,calendar_year,2023-01-01,2023-12-31,1.8862,Figure 5
+Strait of Hormuz,destination,Japan,2024,calendar_year,2024-01-01,2024-12-31,1.7241,Figure 5
+Strait of Hormuz,destination,Japan,2025-H1,first_half,2025-01-01,2025-06-30,1.7047,Figure 5
+Strait of Hormuz,destination,other Asia & Oceania,2020,calendar_year,2020-01-01,2020-12-31,2.0693,Figure 5
+Strait of Hormuz,destination,other Asia & Oceania,2021,calendar_year,2021-01-01,2021-12-31,2.1361,Figure 5
+Strait of Hormuz,destination,other Asia & Oceania,2022,calendar_year,2022-01-01,2022-12-31,2.3142,Figure 5
+Strait of Hormuz,destination,other Asia & Oceania,2023,calendar_year,2023-01-01,2023-12-31,2.1744,Figure 5
+Strait of Hormuz,destination,other Asia & Oceania,2024,calendar_year,2024-01-01,2024-12-31,2.1670,Figure 5
+Strait of Hormuz,destination,other Asia & Oceania,2025-H1,first_half,2025-01-01,2025-06-30,2.2574,Figure 5
+Strait of Hormuz,destination,Europe,2020,calendar_year,2020-01-01,2020-12-31,0.5792,Figure 5
+Strait of Hormuz,destination,Europe,2021,calendar_year,2021-01-01,2021-12-31,0.5459,Figure 5
+Strait of Hormuz,destination,Europe,2022,calendar_year,2022-01-01,2022-12-31,0.8997,Figure 5
+Strait of Hormuz,destination,Europe,2023,calendar_year,2023-01-01,2023-12-31,0.9989,Figure 5
+Strait of Hormuz,destination,Europe,2024,calendar_year,2024-01-01,2024-12-31,0.7470,Figure 5
+Strait of Hormuz,destination,Europe,2025-H1,first_half,2025-01-01,2025-06-30,0.5864,Figure 5
+Strait of Hormuz,destination,United States,2020,calendar_year,2020-01-01,2020-12-31,0.5688,Figure 5
+Strait of Hormuz,destination,United States,2021,calendar_year,2021-01-01,2021-12-31,0.6104,Figure 5
+Strait of Hormuz,destination,United States,2022,calendar_year,2022-01-01,2022-12-31,0.6823,Figure 5
+Strait of Hormuz,destination,United States,2023,calendar_year,2023-01-01,2023-12-31,0.4854,Figure 5
+Strait of Hormuz,destination,United States,2024,calendar_year,2024-01-01,2024-12-31,0.4988,Figure 5
+Strait of Hormuz,destination,United States,2025-H1,first_half,2025-01-01,2025-06-30,0.4268,Figure 5
+Strait of Hormuz,destination,Saudi Arabia,2020,calendar_year,2020-01-01,2020-12-31,0.2798,Figure 5
+Strait of Hormuz,destination,Saudi Arabia,2021,calendar_year,2021-01-01,2021-12-31,0.4468,Figure 5
+Strait of Hormuz,destination,Saudi Arabia,2022,calendar_year,2022-01-01,2022-12-31,0.5237,Figure 5
+Strait of Hormuz,destination,Saudi Arabia,2023,calendar_year,2023-01-01,2023-12-31,0.2795,Figure 5
+Strait of Hormuz,destination,Saudi Arabia,2024,calendar_year,2024-01-01,2024-12-31,0.2344,Figure 5
+Strait of Hormuz,destination,Saudi Arabia,2025-H1,first_half,2025-01-01,2025-06-30,0.0182,Figure 5
+Strait of Hormuz,destination,other,2020,calendar_year,2020-01-01,2020-12-31,0.8161,Figure 5
+Strait of Hormuz,destination,other,2021,calendar_year,2021-01-01,2021-12-31,0.9142,Figure 5
+Strait of Hormuz,destination,other,2022,calendar_year,2022-01-01,2022-12-31,0.8439,Figure 5
+Strait of Hormuz,destination,other,2023,calendar_year,2023-01-01,2023-12-31,1.0248,Figure 5
+Strait of Hormuz,destination,other,2024,calendar_year,2024-01-01,2024-12-31,0.6035,Figure 5
+Strait of Hormuz,destination,other,2025-H1,first_half,2025-01-01,2025-06-30,0.5570,Figure 5
+Suez Canal and SUMED Pipeline,origin,Russia,2020,calendar_year,2020-01-01,2020-12-31,0.1518,Figure 7
+Suez Canal and SUMED Pipeline,origin,Russia,2021,calendar_year,2021-01-01,2021-12-31,0.0678,Figure 7
+Suez Canal and SUMED Pipeline,origin,Russia,2022,calendar_year,2022-01-01,2022-12-31,0.8423,Figure 7
+Suez Canal and SUMED Pipeline,origin,Russia,2023,calendar_year,2023-01-01,2023-12-31,1.7807,Figure 7
+Suez Canal and SUMED Pipeline,origin,Russia,2024,calendar_year,2024-01-01,2024-12-31,1.7922,Figure 7
+Suez Canal and SUMED Pipeline,origin,Russia,2025-H1,first_half,2025-01-01,2025-06-30,1.7129,Figure 7
+Suez Canal and SUMED Pipeline,origin,Kazakhstan,2020,calendar_year,2020-01-01,2020-12-31,0.2598,Figure 7
+Suez Canal and SUMED Pipeline,origin,Kazakhstan,2021,calendar_year,2021-01-01,2021-12-31,0.2744,Figure 7
+Suez Canal and SUMED Pipeline,origin,Kazakhstan,2022,calendar_year,2022-01-01,2022-12-31,0.3620,Figure 7
+Suez Canal and SUMED Pipeline,origin,Kazakhstan,2023,calendar_year,2023-01-01,2023-12-31,0.4130,Figure 7
+Suez Canal and SUMED Pipeline,origin,Kazakhstan,2024,calendar_year,2024-01-01,2024-12-31,0.1327,Figure 7
+Suez Canal and SUMED Pipeline,origin,Kazakhstan,2025-H1,first_half,2025-01-01,2025-06-30,0.1550,Figure 7
+Suez Canal and SUMED Pipeline,origin,Saudi Arabia,2020,calendar_year,2020-01-01,2020-12-31,0.7797,Figure 7
+Suez Canal and SUMED Pipeline,origin,Saudi Arabia,2021,calendar_year,2021-01-01,2021-12-31,0.5418,Figure 7
+Suez Canal and SUMED Pipeline,origin,Saudi Arabia,2022,calendar_year,2022-01-01,2022-12-31,0.7765,Figure 7
+Suez Canal and SUMED Pipeline,origin,Saudi Arabia,2023,calendar_year,2023-01-01,2023-12-31,0.7306,Figure 7
+Suez Canal and SUMED Pipeline,origin,Saudi Arabia,2024,calendar_year,2024-01-01,2024-12-31,0.6601,Figure 7
+Suez Canal and SUMED Pipeline,origin,Saudi Arabia,2025-H1,first_half,2025-01-01,2025-06-30,0.6379,Figure 7
+Suez Canal and SUMED Pipeline,origin,Iraq,2020,calendar_year,2020-01-01,2020-12-31,0.5426,Figure 7
+Suez Canal and SUMED Pipeline,origin,Iraq,2021,calendar_year,2021-01-01,2021-12-31,0.5058,Figure 7
+Suez Canal and SUMED Pipeline,origin,Iraq,2022,calendar_year,2022-01-01,2022-12-31,0.7262,Figure 7
+Suez Canal and SUMED Pipeline,origin,Iraq,2023,calendar_year,2023-01-01,2023-12-31,0.8225,Figure 7
+Suez Canal and SUMED Pipeline,origin,Iraq,2024,calendar_year,2024-01-01,2024-12-31,0.1584,Figure 7
+Suez Canal and SUMED Pipeline,origin,Iraq,2025-H1,first_half,2025-01-01,2025-06-30,0.1038,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Middle East,2020,calendar_year,2020-01-01,2020-12-31,0.1730,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Middle East,2021,calendar_year,2021-01-01,2021-12-31,0.1311,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Middle East,2022,calendar_year,2022-01-01,2022-12-31,0.1949,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Middle East,2023,calendar_year,2023-01-01,2023-12-31,0.2205,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Middle East,2024,calendar_year,2024-01-01,2024-12-31,0.0329,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Middle East,2025-H1,first_half,2025-01-01,2025-06-30,0.0067,Figure 7
+Suez Canal and SUMED Pipeline,origin,Egypt,2020,calendar_year,2020-01-01,2020-12-31,0.1091,Figure 7
+Suez Canal and SUMED Pipeline,origin,Egypt,2021,calendar_year,2021-01-01,2021-12-31,0.0772,Figure 7
+Suez Canal and SUMED Pipeline,origin,Egypt,2022,calendar_year,2022-01-01,2022-12-31,0.0954,Figure 7
+Suez Canal and SUMED Pipeline,origin,Egypt,2023,calendar_year,2023-01-01,2023-12-31,0.1482,Figure 7
+Suez Canal and SUMED Pipeline,origin,Egypt,2024,calendar_year,2024-01-01,2024-12-31,0.1677,Figure 7
+Suez Canal and SUMED Pipeline,origin,Egypt,2025-H1,first_half,2025-01-01,2025-06-30,0.1507,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Africa,2020,calendar_year,2020-01-01,2020-12-31,0.2618,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Africa,2021,calendar_year,2021-01-01,2021-12-31,0.3779,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Africa,2022,calendar_year,2022-01-01,2022-12-31,0.2819,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Africa,2023,calendar_year,2023-01-01,2023-12-31,0.2295,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Africa,2024,calendar_year,2024-01-01,2024-12-31,0.0606,Figure 7
+Suez Canal and SUMED Pipeline,origin,other Africa,2025-H1,first_half,2025-01-01,2025-06-30,0.0321,Figure 7
+Suez Canal and SUMED Pipeline,origin,Americas,2020,calendar_year,2020-01-01,2020-12-31,0.1548,Figure 7
+Suez Canal and SUMED Pipeline,origin,Americas,2021,calendar_year,2021-01-01,2021-12-31,0.1193,Figure 7
+Suez Canal and SUMED Pipeline,origin,Americas,2022,calendar_year,2022-01-01,2022-12-31,0.1456,Figure 7
+Suez Canal and SUMED Pipeline,origin,Americas,2023,calendar_year,2023-01-01,2023-12-31,0.0517,Figure 7
+Suez Canal and SUMED Pipeline,origin,Americas,2024,calendar_year,2024-01-01,2024-12-31,0.0012,Figure 7
+Suez Canal and SUMED Pipeline,origin,Americas,2025-H1,first_half,2025-01-01,2025-06-30,0.0049,Figure 7
+Suez Canal and SUMED Pipeline,origin,Europe,2020,calendar_year,2020-01-01,2020-12-31,0.0797,Figure 7
+Suez Canal and SUMED Pipeline,origin,Europe,2021,calendar_year,2021-01-01,2021-12-31,0.0551,Figure 7
+Suez Canal and SUMED Pipeline,origin,Europe,2022,calendar_year,2022-01-01,2022-12-31,0.0393,Figure 7
+Suez Canal and SUMED Pipeline,origin,Europe,2023,calendar_year,2023-01-01,2023-12-31,0.0192,Figure 7
+Suez Canal and SUMED Pipeline,origin,Europe,2024,calendar_year,2024-01-01,2024-12-31,0.0008,Figure 7
+Suez Canal and SUMED Pipeline,origin,Europe,2025-H1,first_half,2025-01-01,2025-06-30,0.0009,Figure 7
+Suez Canal and SUMED Pipeline,origin,other,2020,calendar_year,2020-01-01,2020-12-31,0.1253,Figure 7
+Suez Canal and SUMED Pipeline,origin,other,2021,calendar_year,2021-01-01,2021-12-31,0.0515,Figure 7
+Suez Canal and SUMED Pipeline,origin,other,2022,calendar_year,2022-01-01,2022-12-31,0.1291,Figure 7
+Suez Canal and SUMED Pipeline,origin,other,2023,calendar_year,2023-01-01,2023-12-31,0.1058,Figure 7
+Suez Canal and SUMED Pipeline,origin,other,2024,calendar_year,2024-01-01,2024-12-31,0.0336,Figure 7
+Suez Canal and SUMED Pipeline,origin,other,2025-H1,first_half,2025-01-01,2025-06-30,0.0098,Figure 7
+Suez Canal and SUMED Pipeline,destination,India,2020,calendar_year,2020-01-01,2020-12-31,0.2890,Figure 7
+Suez Canal and SUMED Pipeline,destination,India,2021,calendar_year,2021-01-01,2021-12-31,0.2560,Figure 7
+Suez Canal and SUMED Pipeline,destination,India,2022,calendar_year,2022-01-01,2022-12-31,0.9937,Figure 7
+Suez Canal and SUMED Pipeline,destination,India,2023,calendar_year,2023-01-01,2023-12-31,1.7005,Figure 7
+Suez Canal and SUMED Pipeline,destination,India,2024,calendar_year,2024-01-01,2024-12-31,1.7044,Figure 7
+Suez Canal and SUMED Pipeline,destination,India,2025-H1,first_half,2025-01-01,2025-06-30,1.6542,Figure 7
+Suez Canal and SUMED Pipeline,destination,China,2020,calendar_year,2020-01-01,2020-12-31,0.4289,Figure 7
+Suez Canal and SUMED Pipeline,destination,China,2021,calendar_year,2021-01-01,2021-12-31,0.2308,Figure 7
+Suez Canal and SUMED Pipeline,destination,China,2022,calendar_year,2022-01-01,2022-12-31,0.3323,Figure 7
+Suez Canal and SUMED Pipeline,destination,China,2023,calendar_year,2023-01-01,2023-12-31,0.5138,Figure 7
+Suez Canal and SUMED Pipeline,destination,China,2024,calendar_year,2024-01-01,2024-12-31,0.2255,Figure 7
+Suez Canal and SUMED Pipeline,destination,China,2025-H1,first_half,2025-01-01,2025-06-30,0.1434,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Asia & Oceania,2020,calendar_year,2020-01-01,2020-12-31,0.3058,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Asia & Oceania,2021,calendar_year,2021-01-01,2021-12-31,0.3366,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Asia & Oceania,2022,calendar_year,2022-01-01,2022-12-31,0.3646,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Asia & Oceania,2023,calendar_year,2023-01-01,2023-12-31,0.2950,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Asia & Oceania,2024,calendar_year,2024-01-01,2024-12-31,0.0458,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Asia & Oceania,2025-H1,first_half,2025-01-01,2025-06-30,0.0776,Figure 7
+Suez Canal and SUMED Pipeline,destination,Poland,2020,calendar_year,2020-01-01,2020-12-31,0.0801,Figure 7
+Suez Canal and SUMED Pipeline,destination,Poland,2021,calendar_year,2021-01-01,2021-12-31,0.0921,Figure 7
+Suez Canal and SUMED Pipeline,destination,Poland,2022,calendar_year,2022-01-01,2022-12-31,0.1889,Figure 7
+Suez Canal and SUMED Pipeline,destination,Poland,2023,calendar_year,2023-01-01,2023-12-31,0.2883,Figure 7
+Suez Canal and SUMED Pipeline,destination,Poland,2024,calendar_year,2024-01-01,2024-12-31,0.2797,Figure 7
+Suez Canal and SUMED Pipeline,destination,Poland,2025-H1,first_half,2025-01-01,2025-06-30,0.2066,Figure 7
+Suez Canal and SUMED Pipeline,destination,Italy,2020,calendar_year,2020-01-01,2020-12-31,0.2725,Figure 7
+Suez Canal and SUMED Pipeline,destination,Italy,2021,calendar_year,2021-01-01,2021-12-31,0.2150,Figure 7
+Suez Canal and SUMED Pipeline,destination,Italy,2022,calendar_year,2022-01-01,2022-12-31,0.2034,Figure 7
+Suez Canal and SUMED Pipeline,destination,Italy,2023,calendar_year,2023-01-01,2023-12-31,0.2888,Figure 7
+Suez Canal and SUMED Pipeline,destination,Italy,2024,calendar_year,2024-01-01,2024-12-31,0.1318,Figure 7
+Suez Canal and SUMED Pipeline,destination,Italy,2025-H1,first_half,2025-01-01,2025-06-30,0.1708,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Europe,2020,calendar_year,2020-01-01,2020-12-31,0.8976,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Europe,2021,calendar_year,2021-01-01,2021-12-31,0.7221,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Europe,2022,calendar_year,2022-01-01,2022-12-31,1.0951,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Europe,2023,calendar_year,2023-01-01,2023-12-31,1.0751,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Europe,2024,calendar_year,2024-01-01,2024-12-31,0.4617,Figure 7
+Suez Canal and SUMED Pipeline,destination,other Europe,2025-H1,first_half,2025-01-01,2025-06-30,0.3941,Figure 7
+Suez Canal and SUMED Pipeline,destination,Africa,2020,calendar_year,2020-01-01,2020-12-31,0.0540,Figure 7
+Suez Canal and SUMED Pipeline,destination,Africa,2021,calendar_year,2021-01-01,2021-12-31,0.0592,Figure 7
+Suez Canal and SUMED Pipeline,destination,Africa,2022,calendar_year,2022-01-01,2022-12-31,0.0450,Figure 7
+Suez Canal and SUMED Pipeline,destination,Africa,2023,calendar_year,2023-01-01,2023-12-31,0.0486,Figure 7
+Suez Canal and SUMED Pipeline,destination,Africa,2024,calendar_year,2024-01-01,2024-12-31,0.0394,Figure 7
+Suez Canal and SUMED Pipeline,destination,Africa,2025-H1,first_half,2025-01-01,2025-06-30,0.0447,Figure 7
+Suez Canal and SUMED Pipeline,destination,Americas,2020,calendar_year,2020-01-01,2020-12-31,0.1372,Figure 7
+Suez Canal and SUMED Pipeline,destination,Americas,2021,calendar_year,2021-01-01,2021-12-31,0.1179,Figure 7
+Suez Canal and SUMED Pipeline,destination,Americas,2022,calendar_year,2022-01-01,2022-12-31,0.1955,Figure 7
+Suez Canal and SUMED Pipeline,destination,Americas,2023,calendar_year,2023-01-01,2023-12-31,0.1611,Figure 7
+Suez Canal and SUMED Pipeline,destination,Americas,2024,calendar_year,2024-01-01,2024-12-31,0.0908,Figure 7
+Suez Canal and SUMED Pipeline,destination,Americas,2025-H1,first_half,2025-01-01,2025-06-30,0.0973,Figure 7
+Suez Canal and SUMED Pipeline,destination,Middle East,2020,calendar_year,2020-01-01,2020-12-31,0.1285,Figure 7
+Suez Canal and SUMED Pipeline,destination,Middle East,2021,calendar_year,2021-01-01,2021-12-31,0.1295,Figure 7
+Suez Canal and SUMED Pipeline,destination,Middle East,2022,calendar_year,2022-01-01,2022-12-31,0.1530,Figure 7
+Suez Canal and SUMED Pipeline,destination,Middle East,2023,calendar_year,2023-01-01,2023-12-31,0.1408,Figure 7
+Suez Canal and SUMED Pipeline,destination,Middle East,2024,calendar_year,2024-01-01,2024-12-31,0.0514,Figure 7
+Suez Canal and SUMED Pipeline,destination,Middle East,2025-H1,first_half,2025-01-01,2025-06-30,0.0026,Figure 7
+Suez Canal and SUMED Pipeline,destination,other,2020,calendar_year,2020-01-01,2020-12-31,0.0441,Figure 7
+Suez Canal and SUMED Pipeline,destination,other,2021,calendar_year,2021-01-01,2021-12-31,0.0430,Figure 7
+Suez Canal and SUMED Pipeline,destination,other,2022,calendar_year,2022-01-01,2022-12-31,0.0216,Figure 7
+Suez Canal and SUMED Pipeline,destination,other,2023,calendar_year,2023-01-01,2023-12-31,0.0098,Figure 7
+Suez Canal and SUMED Pipeline,destination,other,2024,calendar_year,2024-01-01,2024-12-31,0.0095,Figure 7
+Suez Canal and SUMED Pipeline,destination,other,2025-H1,first_half,2025-01-01,2025-06-30,0.0234,Figure 7
+Danish Straits,origin,Russia,2020,calendar_year,2020-01-01,2020-12-31,0.7608,Figure 9
+Danish Straits,origin,Russia,2021,calendar_year,2021-01-01,2021-12-31,0.8027,Figure 9
+Danish Straits,origin,Russia,2022,calendar_year,2022-01-01,2022-12-31,1.2704,Figure 9
+Danish Straits,origin,Russia,2023,calendar_year,2023-01-01,2023-12-31,1.4456,Figure 9
+Danish Straits,origin,Russia,2024,calendar_year,2024-01-01,2024-12-31,1.4613,Figure 9
+Danish Straits,origin,Russia,2025-H1,first_half,2025-01-01,2025-06-30,1.3610,Figure 9
+Danish Straits,origin,Norway,2020,calendar_year,2020-01-01,2020-12-31,0.0509,Figure 9
+Danish Straits,origin,Norway,2021,calendar_year,2021-01-01,2021-12-31,0.0537,Figure 9
+Danish Straits,origin,Norway,2022,calendar_year,2022-01-01,2022-12-31,0.2582,Figure 9
+Danish Straits,origin,Norway,2023,calendar_year,2023-01-01,2023-12-31,0.4598,Figure 9
+Danish Straits,origin,Norway,2024,calendar_year,2024-01-01,2024-12-31,0.4500,Figure 9
+Danish Straits,origin,Norway,2025-H1,first_half,2025-01-01,2025-06-30,0.5264,Figure 9
+Danish Straits,origin,United Kingdom,2020,calendar_year,2020-01-01,2020-12-31,0.0245,Figure 9
+Danish Straits,origin,United Kingdom,2021,calendar_year,2021-01-01,2021-12-31,0.0206,Figure 9
+Danish Straits,origin,United Kingdom,2022,calendar_year,2022-01-01,2022-12-31,0.1191,Figure 9
+Danish Straits,origin,United Kingdom,2023,calendar_year,2023-01-01,2023-12-31,0.1060,Figure 9
+Danish Straits,origin,United Kingdom,2024,calendar_year,2024-01-01,2024-12-31,0.1237,Figure 9
+Danish Straits,origin,United Kingdom,2025-H1,first_half,2025-01-01,2025-06-30,0.1251,Figure 9
+Danish Straits,origin,Egypt,2020,calendar_year,2020-01-01,2020-12-31,0.1017,Figure 9
+Danish Straits,origin,Egypt,2021,calendar_year,2021-01-01,2021-12-31,0.0935,Figure 9
+Danish Straits,origin,Egypt,2022,calendar_year,2022-01-01,2022-12-31,0.2256,Figure 9
+Danish Straits,origin,Egypt,2023,calendar_year,2023-01-01,2023-12-31,0.2966,Figure 9
+Danish Straits,origin,Egypt,2024,calendar_year,2024-01-01,2024-12-31,0.3645,Figure 9
+Danish Straits,origin,Egypt,2025-H1,first_half,2025-01-01,2025-06-30,0.2979,Figure 9
+Danish Straits,origin,Guyana,2020,calendar_year,2020-01-01,2020-12-31,0.0000,Figure 9
+Danish Straits,origin,Guyana,2021,calendar_year,2021-01-01,2021-12-31,0.0000,Figure 9
+Danish Straits,origin,Guyana,2022,calendar_year,2022-01-01,2022-12-31,0.0037,Figure 9
+Danish Straits,origin,Guyana,2023,calendar_year,2023-01-01,2023-12-31,0.0238,Figure 9
+Danish Straits,origin,Guyana,2024,calendar_year,2024-01-01,2024-12-31,0.0510,Figure 9
+Danish Straits,origin,Guyana,2025-H1,first_half,2025-01-01,2025-06-30,0.0713,Figure 9
+Danish Straits,origin,United States,2020,calendar_year,2020-01-01,2020-12-31,0.0094,Figure 9
+Danish Straits,origin,United States,2021,calendar_year,2021-01-01,2021-12-31,0.0095,Figure 9
+Danish Straits,origin,United States,2022,calendar_year,2022-01-01,2022-12-31,0.0635,Figure 9
+Danish Straits,origin,United States,2023,calendar_year,2023-01-01,2023-12-31,0.1455,Figure 9
+Danish Straits,origin,United States,2024,calendar_year,2024-01-01,2024-12-31,0.0848,Figure 9
+Danish Straits,origin,United States,2025-H1,first_half,2025-01-01,2025-06-30,0.0685,Figure 9
+Danish Straits,origin,other,2020,calendar_year,2020-01-01,2020-12-31,0.0860,Figure 9
+Danish Straits,origin,other,2021,calendar_year,2021-01-01,2021-12-31,0.0883,Figure 9
+Danish Straits,origin,other,2022,calendar_year,2022-01-01,2022-12-31,0.1506,Figure 9
+Danish Straits,origin,other,2023,calendar_year,2023-01-01,2023-12-31,0.2917,Figure 9
+Danish Straits,origin,other,2024,calendar_year,2024-01-01,2024-12-31,0.2004,Figure 9
+Danish Straits,origin,other,2025-H1,first_half,2025-01-01,2025-06-30,0.2270,Figure 9
+Danish Straits,destination,India,2020,calendar_year,2020-01-01,2020-12-31,0.0022,Figure 9
+Danish Straits,destination,India,2021,calendar_year,2021-01-01,2021-12-31,0.0000,Figure 9
+Danish Straits,destination,India,2022,calendar_year,2022-01-01,2022-12-31,0.5081,Figure 9
+Danish Straits,destination,India,2023,calendar_year,2023-01-01,2023-12-31,1.0691,Figure 9
+Danish Straits,destination,India,2024,calendar_year,2024-01-01,2024-12-31,1.1080,Figure 9
+Danish Straits,destination,India,2025-H1,first_half,2025-01-01,2025-06-30,1.0716,Figure 9
+Danish Straits,destination,China,2020,calendar_year,2020-01-01,2020-12-31,0.1356,Figure 9
+Danish Straits,destination,China,2021,calendar_year,2021-01-01,2021-12-31,0.0399,Figure 9
+Danish Straits,destination,China,2022,calendar_year,2022-01-01,2022-12-31,0.1826,Figure 9
+Danish Straits,destination,China,2023,calendar_year,2023-01-01,2023-12-31,0.1798,Figure 9
+Danish Straits,destination,China,2024,calendar_year,2024-01-01,2024-12-31,0.0894,Figure 9
+Danish Straits,destination,China,2025-H1,first_half,2025-01-01,2025-06-30,0.0393,Figure 9
+Danish Straits,destination,Poland,2020,calendar_year,2020-01-01,2020-12-31,0.1545,Figure 9
+Danish Straits,destination,Poland,2021,calendar_year,2021-01-01,2021-12-31,0.1856,Figure 9
+Danish Straits,destination,Poland,2022,calendar_year,2022-01-01,2022-12-31,0.3922,Figure 9
+Danish Straits,destination,Poland,2023,calendar_year,2023-01-01,2023-12-31,0.6743,Figure 9
+Danish Straits,destination,Poland,2024,calendar_year,2024-01-01,2024-12-31,0.7135,Figure 9
+Danish Straits,destination,Poland,2025-H1,first_half,2025-01-01,2025-06-30,0.7111,Figure 9
+Danish Straits,destination,Türkiye,2020,calendar_year,2020-01-01,2020-12-31,0.0240,Figure 9
+Danish Straits,destination,Türkiye,2021,calendar_year,2021-01-01,2021-12-31,0.0304,Figure 9
+Danish Straits,destination,Türkiye,2022,calendar_year,2022-01-01,2022-12-31,0.1704,Figure 9
+Danish Straits,destination,Türkiye,2023,calendar_year,2023-01-01,2023-12-31,0.2103,Figure 9
+Danish Straits,destination,Türkiye,2024,calendar_year,2024-01-01,2024-12-31,0.2495,Figure 9
+Danish Straits,destination,Türkiye,2025-H1,first_half,2025-01-01,2025-06-30,0.2391,Figure 9
+Danish Straits,destination,Finland,2020,calendar_year,2020-01-01,2020-12-31,0.0550,Figure 9
+Danish Straits,destination,Finland,2021,calendar_year,2021-01-01,2021-12-31,0.0300,Figure 9
+Danish Straits,destination,Finland,2022,calendar_year,2022-01-01,2022-12-31,0.1704,Figure 9
+Danish Straits,destination,Finland,2023,calendar_year,2023-01-01,2023-12-31,0.2131,Figure 9
+Danish Straits,destination,Finland,2024,calendar_year,2024-01-01,2024-12-31,0.1833,Figure 9
+Danish Straits,destination,Finland,2025-H1,first_half,2025-01-01,2025-06-30,0.2175,Figure 9
+Danish Straits,destination,Germany,2020,calendar_year,2020-01-01,2020-12-31,0.0446,Figure 9
+Danish Straits,destination,Germany,2021,calendar_year,2021-01-01,2021-12-31,0.0807,Figure 9
+Danish Straits,destination,Germany,2022,calendar_year,2022-01-01,2022-12-31,0.0492,Figure 9
+Danish Straits,destination,Germany,2023,calendar_year,2023-01-01,2023-12-31,0.1106,Figure 9
+Danish Straits,destination,Germany,2024,calendar_year,2024-01-01,2024-12-31,0.1180,Figure 9
+Danish Straits,destination,Germany,2025-H1,first_half,2025-01-01,2025-06-30,0.1222,Figure 9
+Danish Straits,destination,Netherlands,2020,calendar_year,2020-01-01,2020-12-31,0.2862,Figure 9
+Danish Straits,destination,Netherlands,2021,calendar_year,2021-01-01,2021-12-31,0.3662,Figure 9
+Danish Straits,destination,Netherlands,2022,calendar_year,2022-01-01,2022-12-31,0.1864,Figure 9
+Danish Straits,destination,Netherlands,2023,calendar_year,2023-01-01,2023-12-31,0.0039,Figure 9
+Danish Straits,destination,Netherlands,2024,calendar_year,2024-01-01,2024-12-31,0.0141,Figure 9
+Danish Straits,destination,Netherlands,2025-H1,first_half,2025-01-01,2025-06-30,0.0244,Figure 9
+Danish Straits,destination,other Europe,2020,calendar_year,2020-01-01,2020-12-31,0.2947,Figure 9
+Danish Straits,destination,other Europe,2021,calendar_year,2021-01-01,2021-12-31,0.2892,Figure 9
+Danish Straits,destination,other Europe,2022,calendar_year,2022-01-01,2022-12-31,0.3991,Figure 9
+Danish Straits,destination,other Europe,2023,calendar_year,2023-01-01,2023-12-31,0.2733,Figure 9
+Danish Straits,destination,other Europe,2024,calendar_year,2024-01-01,2024-12-31,0.2400,Figure 9
+Danish Straits,destination,other Europe,2025-H1,first_half,2025-01-01,2025-06-30,0.2265,Figure 9
+Danish Straits,destination,other,2020,calendar_year,2020-01-01,2020-12-31,0.0364,Figure 9
+Danish Straits,destination,other,2021,calendar_year,2021-01-01,2021-12-31,0.0463,Figure 9
+Danish Straits,destination,other,2022,calendar_year,2022-01-01,2022-12-31,0.0326,Figure 9
+Danish Straits,destination,other,2023,calendar_year,2023-01-01,2023-12-31,0.0347,Figure 9
+Danish Straits,destination,other,2024,calendar_year,2024-01-01,2024-12-31,0.0198,Figure 9
+Danish Straits,destination,other,2025-H1,first_half,2025-01-01,2025-06-30,0.0254,Figure 9
+Dardanelles Strait,origin,Kazakhstan,2020,calendar_year,2020-01-01,2020-12-31,1.2100,Figure 11
+Dardanelles Strait,origin,Kazakhstan,2021,calendar_year,2021-01-01,2021-12-31,1.2664,Figure 11
+Dardanelles Strait,origin,Kazakhstan,2022,calendar_year,2022-01-01,2022-12-31,1.2333,Figure 11
+Dardanelles Strait,origin,Kazakhstan,2023,calendar_year,2023-01-01,2023-12-31,1.3764,Figure 11
+Dardanelles Strait,origin,Kazakhstan,2024,calendar_year,2024-01-01,2024-12-31,1.3078,Figure 11
+Dardanelles Strait,origin,Kazakhstan,2025-H1,first_half,2025-01-01,2025-06-30,1.5030,Figure 11
+Dardanelles Strait,origin,Russia,2020,calendar_year,2020-01-01,2020-12-31,0.2213,Figure 11
+Dardanelles Strait,origin,Russia,2021,calendar_year,2021-01-01,2021-12-31,0.2228,Figure 11
+Dardanelles Strait,origin,Russia,2022,calendar_year,2022-01-01,2022-12-31,0.3237,Figure 11
+Dardanelles Strait,origin,Russia,2023,calendar_year,2023-01-01,2023-12-31,0.3964,Figure 11
+Dardanelles Strait,origin,Russia,2024,calendar_year,2024-01-01,2024-12-31,0.4969,Figure 11
+Dardanelles Strait,origin,Russia,2025-H1,first_half,2025-01-01,2025-06-30,0.4759,Figure 11
+Dardanelles Strait,origin,other,2020,calendar_year,2020-01-01,2020-12-31,0.3135,Figure 11
+Dardanelles Strait,origin,other,2021,calendar_year,2021-01-01,2021-12-31,0.3140,Figure 11
+Dardanelles Strait,origin,other,2022,calendar_year,2022-01-01,2022-12-31,0.1808,Figure 11
+Dardanelles Strait,origin,other,2023,calendar_year,2023-01-01,2023-12-31,0.1612,Figure 11
+Dardanelles Strait,origin,other,2024,calendar_year,2024-01-01,2024-12-31,0.2322,Figure 11
+Dardanelles Strait,origin,other,2025-H1,first_half,2025-01-01,2025-06-30,0.1936,Figure 11
+Dardanelles Strait,destination,India,2020,calendar_year,2020-01-01,2020-12-31,0.1184,Figure 11
+Dardanelles Strait,destination,India,2021,calendar_year,2021-01-01,2021-12-31,0.0899,Figure 11
+Dardanelles Strait,destination,India,2022,calendar_year,2022-01-01,2022-12-31,0.2465,Figure 11
+Dardanelles Strait,destination,India,2023,calendar_year,2023-01-01,2023-12-31,0.3763,Figure 11
+Dardanelles Strait,destination,India,2024,calendar_year,2024-01-01,2024-12-31,0.4020,Figure 11
+Dardanelles Strait,destination,India,2025-H1,first_half,2025-01-01,2025-06-30,0.4975,Figure 11
+Dardanelles Strait,destination,China,2020,calendar_year,2020-01-01,2020-12-31,0.1021,Figure 11
+Dardanelles Strait,destination,China,2021,calendar_year,2021-01-01,2021-12-31,0.1097,Figure 11
+Dardanelles Strait,destination,China,2022,calendar_year,2022-01-01,2022-12-31,0.1004,Figure 11
+Dardanelles Strait,destination,China,2023,calendar_year,2023-01-01,2023-12-31,0.2034,Figure 11
+Dardanelles Strait,destination,China,2024,calendar_year,2024-01-01,2024-12-31,0.0947,Figure 11
+Dardanelles Strait,destination,China,2025-H1,first_half,2025-01-01,2025-06-30,0.1327,Figure 11
+Dardanelles Strait,destination,other Asia & Oceania,2020,calendar_year,2020-01-01,2020-12-31,0.1161,Figure 11
+Dardanelles Strait,destination,other Asia & Oceania,2021,calendar_year,2021-01-01,2021-12-31,0.1406,Figure 11
+Dardanelles Strait,destination,other Asia & Oceania,2022,calendar_year,2022-01-01,2022-12-31,0.1522,Figure 11
+Dardanelles Strait,destination,other Asia & Oceania,2023,calendar_year,2023-01-01,2023-12-31,0.1367,Figure 11
+Dardanelles Strait,destination,other Asia & Oceania,2024,calendar_year,2024-01-01,2024-12-31,0.0511,Figure 11
+Dardanelles Strait,destination,other Asia & Oceania,2025-H1,first_half,2025-01-01,2025-06-30,0.0901,Figure 11
+Dardanelles Strait,destination,Italy,2020,calendar_year,2020-01-01,2020-12-31,0.3711,Figure 11
+Dardanelles Strait,destination,Italy,2021,calendar_year,2021-01-01,2021-12-31,0.3619,Figure 11
+Dardanelles Strait,destination,Italy,2022,calendar_year,2022-01-01,2022-12-31,0.3808,Figure 11
+Dardanelles Strait,destination,Italy,2023,calendar_year,2023-01-01,2023-12-31,0.3218,Figure 11
+Dardanelles Strait,destination,Italy,2024,calendar_year,2024-01-01,2024-12-31,0.4563,Figure 11
+Dardanelles Strait,destination,Italy,2025-H1,first_half,2025-01-01,2025-06-30,0.4339,Figure 11
+Dardanelles Strait,destination,Netherlands,2020,calendar_year,2020-01-01,2020-12-31,0.1196,Figure 11
+Dardanelles Strait,destination,Netherlands,2021,calendar_year,2021-01-01,2021-12-31,0.1441,Figure 11
+Dardanelles Strait,destination,Netherlands,2022,calendar_year,2022-01-01,2022-12-31,0.1066,Figure 11
+Dardanelles Strait,destination,Netherlands,2023,calendar_year,2023-01-01,2023-12-31,0.1207,Figure 11
+Dardanelles Strait,destination,Netherlands,2024,calendar_year,2024-01-01,2024-12-31,0.1797,Figure 11
+Dardanelles Strait,destination,Netherlands,2025-H1,first_half,2025-01-01,2025-06-30,0.2360,Figure 11
+Dardanelles Strait,destination,Türkiye,2020,calendar_year,2020-01-01,2020-12-31,0.2429,Figure 11
+Dardanelles Strait,destination,Türkiye,2021,calendar_year,2021-01-01,2021-12-31,0.3211,Figure 11
+Dardanelles Strait,destination,Türkiye,2022,calendar_year,2022-01-01,2022-12-31,0.2593,Figure 11
+Dardanelles Strait,destination,Türkiye,2023,calendar_year,2023-01-01,2023-12-31,0.2328,Figure 11
+Dardanelles Strait,destination,Türkiye,2024,calendar_year,2024-01-01,2024-12-31,0.2386,Figure 11
+Dardanelles Strait,destination,Türkiye,2025-H1,first_half,2025-01-01,2025-06-30,0.2005,Figure 11
+Dardanelles Strait,destination,France,2020,calendar_year,2020-01-01,2020-12-31,0.1200,Figure 11
+Dardanelles Strait,destination,France,2021,calendar_year,2021-01-01,2021-12-31,0.1052,Figure 11
+Dardanelles Strait,destination,France,2022,calendar_year,2022-01-01,2022-12-31,0.1214,Figure 11
+Dardanelles Strait,destination,France,2023,calendar_year,2023-01-01,2023-12-31,0.1122,Figure 11
+Dardanelles Strait,destination,France,2024,calendar_year,2024-01-01,2024-12-31,0.1143,Figure 11
+Dardanelles Strait,destination,France,2025-H1,first_half,2025-01-01,2025-06-30,0.1434,Figure 11
+Dardanelles Strait,destination,Greece,2020,calendar_year,2020-01-01,2020-12-31,0.1361,Figure 11
+Dardanelles Strait,destination,Greece,2021,calendar_year,2021-01-01,2021-12-31,0.1142,Figure 11
+Dardanelles Strait,destination,Greece,2022,calendar_year,2022-01-01,2022-12-31,0.0707,Figure 11
+Dardanelles Strait,destination,Greece,2023,calendar_year,2023-01-01,2023-12-31,0.1163,Figure 11
+Dardanelles Strait,destination,Greece,2024,calendar_year,2024-01-01,2024-12-31,0.1359,Figure 11
+Dardanelles Strait,destination,Greece,2025-H1,first_half,2025-01-01,2025-06-30,0.1055,Figure 11
+Dardanelles Strait,destination,other Europe,2020,calendar_year,2020-01-01,2020-12-31,0.2299,Figure 11
+Dardanelles Strait,destination,other Europe,2021,calendar_year,2021-01-01,2021-12-31,0.2392,Figure 11
+Dardanelles Strait,destination,other Europe,2022,calendar_year,2022-01-01,2022-12-31,0.1982,Figure 11
+Dardanelles Strait,destination,other Europe,2023,calendar_year,2023-01-01,2023-12-31,0.1832,Figure 11
+Dardanelles Strait,destination,other Europe,2024,calendar_year,2024-01-01,2024-12-31,0.2509,Figure 11
+Dardanelles Strait,destination,other Europe,2025-H1,first_half,2025-01-01,2025-06-30,0.2329,Figure 11
+Dardanelles Strait,destination,other,2020,calendar_year,2020-01-01,2020-12-31,0.1887,Figure 11
+Dardanelles Strait,destination,other,2021,calendar_year,2021-01-01,2021-12-31,0.1771,Figure 11
+Dardanelles Strait,destination,other,2022,calendar_year,2022-01-01,2022-12-31,0.1016,Figure 11
+Dardanelles Strait,destination,other,2023,calendar_year,2023-01-01,2023-12-31,0.1306,Figure 11
+Dardanelles Strait,destination,other,2024,calendar_year,2024-01-01,2024-12-31,0.1133,Figure 11
+Dardanelles Strait,destination,other,2025-H1,first_half,2025-01-01,2025-06-30,0.1001,Figure 11
+Cape of Good Hope,origin,United States,2020,calendar_year,2020-01-01,2020-12-31,1.2360,Figure 14
+Cape of Good Hope,origin,United States,2021,calendar_year,2021-01-01,2021-12-31,1.1389,Figure 14
+Cape of Good Hope,origin,United States,2022,calendar_year,2022-01-01,2022-12-31,1.2689,Figure 14
+Cape of Good Hope,origin,United States,2023,calendar_year,2023-01-01,2023-12-31,1.6356,Figure 14
+Cape of Good Hope,origin,United States,2024,calendar_year,2024-01-01,2024-12-31,1.4761,Figure 14
+Cape of Good Hope,origin,United States,2025-H1,first_half,2025-01-01,2025-06-30,1.3868,Figure 14
+Cape of Good Hope,origin,Brazil,2020,calendar_year,2020-01-01,2020-12-31,1.0111,Figure 14
+Cape of Good Hope,origin,Brazil,2021,calendar_year,2021-01-01,2021-12-31,0.8194,Figure 14
+Cape of Good Hope,origin,Brazil,2022,calendar_year,2022-01-01,2022-12-31,0.7130,Figure 14
+Cape of Good Hope,origin,Brazil,2023,calendar_year,2023-01-01,2023-12-31,0.9167,Figure 14
+Cape of Good Hope,origin,Brazil,2024,calendar_year,2024-01-01,2024-12-31,0.8991,Figure 14
+Cape of Good Hope,origin,Brazil,2025-H1,first_half,2025-01-01,2025-06-30,1.0711,Figure 14
+Cape of Good Hope,origin,other Americas,2020,calendar_year,2020-01-01,2020-12-31,0.7069,Figure 14
+Cape of Good Hope,origin,other Americas,2021,calendar_year,2021-01-01,2021-12-31,0.7025,Figure 14
+Cape of Good Hope,origin,other Americas,2022,calendar_year,2022-01-01,2022-12-31,0.6467,Figure 14
+Cape of Good Hope,origin,other Americas,2023,calendar_year,2023-01-01,2023-12-31,0.6036,Figure 14
+Cape of Good Hope,origin,other Americas,2024,calendar_year,2024-01-01,2024-12-31,0.5858,Figure 14
+Cape of Good Hope,origin,other Americas,2025-H1,first_half,2025-01-01,2025-06-30,0.6795,Figure 14
+Cape of Good Hope,origin,Angola,2020,calendar_year,2020-01-01,2020-12-31,1.0290,Figure 14
+Cape of Good Hope,origin,Angola,2021,calendar_year,2021-01-01,2021-12-31,0.9657,Figure 14
+Cape of Good Hope,origin,Angola,2022,calendar_year,2022-01-01,2022-12-31,0.7496,Figure 14
+Cape of Good Hope,origin,Angola,2023,calendar_year,2023-01-01,2023-12-31,0.7311,Figure 14
+Cape of Good Hope,origin,Angola,2024,calendar_year,2024-01-01,2024-12-31,0.7641,Figure 14
+Cape of Good Hope,origin,Angola,2025-H1,first_half,2025-01-01,2025-06-30,0.7681,Figure 14
+Cape of Good Hope,origin,Nigeria,2020,calendar_year,2020-01-01,2020-12-31,0.7374,Figure 14
+Cape of Good Hope,origin,Nigeria,2021,calendar_year,2021-01-01,2021-12-31,0.5728,Figure 14
+Cape of Good Hope,origin,Nigeria,2022,calendar_year,2022-01-01,2022-12-31,0.4435,Figure 14
+Cape of Good Hope,origin,Nigeria,2023,calendar_year,2023-01-01,2023-12-31,0.3651,Figure 14
+Cape of Good Hope,origin,Nigeria,2024,calendar_year,2024-01-01,2024-12-31,0.3087,Figure 14
+Cape of Good Hope,origin,Nigeria,2025-H1,first_half,2025-01-01,2025-06-30,0.3840,Figure 14
+Cape of Good Hope,origin,other Africa,2020,calendar_year,2020-01-01,2020-12-31,0.7950,Figure 14
+Cape of Good Hope,origin,other Africa,2021,calendar_year,2021-01-01,2021-12-31,0.7005,Figure 14
+Cape of Good Hope,origin,other Africa,2022,calendar_year,2022-01-01,2022-12-31,0.4985,Figure 14
+Cape of Good Hope,origin,other Africa,2023,calendar_year,2023-01-01,2023-12-31,0.5129,Figure 14
+Cape of Good Hope,origin,other Africa,2024,calendar_year,2024-01-01,2024-12-31,0.6718,Figure 14
+Cape of Good Hope,origin,other Africa,2025-H1,first_half,2025-01-01,2025-06-30,0.7407,Figure 14
+Cape of Good Hope,origin,Iraq,2020,calendar_year,2020-01-01,2020-12-31,0.0531,Figure 14
+Cape of Good Hope,origin,Iraq,2021,calendar_year,2021-01-01,2021-12-31,0.0287,Figure 14
+Cape of Good Hope,origin,Iraq,2022,calendar_year,2022-01-01,2022-12-31,0.0346,Figure 14
+Cape of Good Hope,origin,Iraq,2023,calendar_year,2023-01-01,2023-12-31,0.0000,Figure 14
+Cape of Good Hope,origin,Iraq,2024,calendar_year,2024-01-01,2024-12-31,0.5472,Figure 14
+Cape of Good Hope,origin,Iraq,2025-H1,first_half,2025-01-01,2025-06-30,0.4204,Figure 14
+Cape of Good Hope,origin,Saudi Arabia,2020,calendar_year,2020-01-01,2020-12-31,0.3569,Figure 14
+Cape of Good Hope,origin,Saudi Arabia,2021,calendar_year,2021-01-01,2021-12-31,0.3170,Figure 14
+Cape of Good Hope,origin,Saudi Arabia,2022,calendar_year,2022-01-01,2022-12-31,0.3096,Figure 14
+Cape of Good Hope,origin,Saudi Arabia,2023,calendar_year,2023-01-01,2023-12-31,0.1911,Figure 14
+Cape of Good Hope,origin,Saudi Arabia,2024,calendar_year,2024-01-01,2024-12-31,0.2941,Figure 14
+Cape of Good Hope,origin,Saudi Arabia,2025-H1,first_half,2025-01-01,2025-06-30,0.2366,Figure 14
+Cape of Good Hope,origin,Kazakhstan,2020,calendar_year,2020-01-01,2020-12-31,0.0140,Figure 14
+Cape of Good Hope,origin,Kazakhstan,2021,calendar_year,2021-01-01,2021-12-31,0.0114,Figure 14
+Cape of Good Hope,origin,Kazakhstan,2022,calendar_year,2022-01-01,2022-12-31,0.0017,Figure 14
+Cape of Good Hope,origin,Kazakhstan,2023,calendar_year,2023-01-01,2023-12-31,0.0028,Figure 14
+Cape of Good Hope,origin,Kazakhstan,2024,calendar_year,2024-01-01,2024-12-31,0.0442,Figure 14
+Cape of Good Hope,origin,Kazakhstan,2025-H1,first_half,2025-01-01,2025-06-30,0.1640,Figure 14
+Cape of Good Hope,origin,other,2020,calendar_year,2020-01-01,2020-12-31,0.5964,Figure 14
+Cape of Good Hope,origin,other,2021,calendar_year,2021-01-01,2021-12-31,0.5430,Figure 14
+Cape of Good Hope,origin,other,2022,calendar_year,2022-01-01,2022-12-31,0.2615,Figure 14
+Cape of Good Hope,origin,other,2023,calendar_year,2023-01-01,2023-12-31,0.1423,Figure 14
+Cape of Good Hope,origin,other,2024,calendar_year,2024-01-01,2024-12-31,0.2561,Figure 14
+Cape of Good Hope,origin,other,2025-H1,first_half,2025-01-01,2025-06-30,0.2681,Figure 14
+Cape of Good Hope,destination,China,2020,calendar_year,2020-01-01,2020-12-31,3.3904,Figure 14
+Cape of Good Hope,destination,China,2021,calendar_year,2021-01-01,2021-12-31,2.5698,Figure 14
+Cape of Good Hope,destination,China,2022,calendar_year,2022-01-01,2022-12-31,2.0761,Figure 14
+Cape of Good Hope,destination,China,2023,calendar_year,2023-01-01,2023-12-31,2.5312,Figure 14
+Cape of Good Hope,destination,China,2024,calendar_year,2024-01-01,2024-12-31,2.2353,Figure 14
+Cape of Good Hope,destination,China,2025-H1,first_half,2025-01-01,2025-06-30,2.5227,Figure 14
+Cape of Good Hope,destination,India,2020,calendar_year,2020-01-01,2020-12-31,1.0231,Figure 14
+Cape of Good Hope,destination,India,2021,calendar_year,2021-01-01,2021-12-31,1.1446,Figure 14
+Cape of Good Hope,destination,India,2022,calendar_year,2022-01-01,2022-12-31,0.7654,Figure 14
+Cape of Good Hope,destination,India,2023,calendar_year,2023-01-01,2023-12-31,0.5286,Figure 14
+Cape of Good Hope,destination,India,2024,calendar_year,2024-01-01,2024-12-31,0.7000,Figure 14
+Cape of Good Hope,destination,India,2025-H1,first_half,2025-01-01,2025-06-30,0.8331,Figure 14
+Cape of Good Hope,destination,South Korea,2020,calendar_year,2020-01-01,2020-12-31,0.5067,Figure 14
+Cape of Good Hope,destination,South Korea,2021,calendar_year,2021-01-01,2021-12-31,0.6795,Figure 14
+Cape of Good Hope,destination,South Korea,2022,calendar_year,2022-01-01,2022-12-31,0.5792,Figure 14
+Cape of Good Hope,destination,South Korea,2023,calendar_year,2023-01-01,2023-12-31,0.5649,Figure 14
+Cape of Good Hope,destination,South Korea,2024,calendar_year,2024-01-01,2024-12-31,0.6695,Figure 14
+Cape of Good Hope,destination,South Korea,2025-H1,first_half,2025-01-01,2025-06-30,0.7166,Figure 14
+Cape of Good Hope,destination,Taiwan,2020,calendar_year,2020-01-01,2020-12-31,0.1870,Figure 14
+Cape of Good Hope,destination,Taiwan,2021,calendar_year,2021-01-01,2021-12-31,0.1934,Figure 14
+Cape of Good Hope,destination,Taiwan,2022,calendar_year,2022-01-01,2022-12-31,0.1951,Figure 14
+Cape of Good Hope,destination,Taiwan,2023,calendar_year,2023-01-01,2023-12-31,0.2383,Figure 14
+Cape of Good Hope,destination,Taiwan,2024,calendar_year,2024-01-01,2024-12-31,0.2186,Figure 14
+Cape of Good Hope,destination,Taiwan,2025-H1,first_half,2025-01-01,2025-06-30,0.2584,Figure 14
+Cape of Good Hope,destination,Indonesia,2020,calendar_year,2020-01-01,2020-12-31,0.0864,Figure 14
+Cape of Good Hope,destination,Indonesia,2021,calendar_year,2021-01-01,2021-12-31,0.1108,Figure 14
+Cape of Good Hope,destination,Indonesia,2022,calendar_year,2022-01-01,2022-12-31,0.1764,Figure 14
+Cape of Good Hope,destination,Indonesia,2023,calendar_year,2023-01-01,2023-12-31,0.2425,Figure 14
+Cape of Good Hope,destination,Indonesia,2024,calendar_year,2024-01-01,2024-12-31,0.2096,Figure 14
+Cape of Good Hope,destination,Indonesia,2025-H1,first_half,2025-01-01,2025-06-30,0.2017,Figure 14
+Cape of Good Hope,destination,Singapore,2020,calendar_year,2020-01-01,2020-12-31,0.1851,Figure 14
+Cape of Good Hope,destination,Singapore,2021,calendar_year,2021-01-01,2021-12-31,0.2282,Figure 14
+Cape of Good Hope,destination,Singapore,2022,calendar_year,2022-01-01,2022-12-31,0.3681,Figure 14
+Cape of Good Hope,destination,Singapore,2023,calendar_year,2023-01-01,2023-12-31,0.3370,Figure 14
+Cape of Good Hope,destination,Singapore,2024,calendar_year,2024-01-01,2024-12-31,0.3736,Figure 14
+Cape of Good Hope,destination,Singapore,2025-H1,first_half,2025-01-01,2025-06-30,0.1917,Figure 14
+Cape of Good Hope,destination,other Asia & Oceania,2020,calendar_year,2020-01-01,2020-12-31,0.3657,Figure 14
+Cape of Good Hope,destination,other Asia & Oceania,2021,calendar_year,2021-01-01,2021-12-31,0.2366,Figure 14
+Cape of Good Hope,destination,other Asia & Oceania,2022,calendar_year,2022-01-01,2022-12-31,0.2277,Figure 14
+Cape of Good Hope,destination,other Asia & Oceania,2023,calendar_year,2023-01-01,2023-12-31,0.3244,Figure 14
+Cape of Good Hope,destination,other Asia & Oceania,2024,calendar_year,2024-01-01,2024-12-31,0.3891,Figure 14
+Cape of Good Hope,destination,other Asia & Oceania,2025-H1,first_half,2025-01-01,2025-06-30,0.4790,Figure 14
+Cape of Good Hope,destination,Europe,2020,calendar_year,2020-01-01,2020-12-31,0.0369,Figure 14
+Cape of Good Hope,destination,Europe,2021,calendar_year,2021-01-01,2021-12-31,0.0038,Figure 14
+Cape of Good Hope,destination,Europe,2022,calendar_year,2022-01-01,2022-12-31,0.0324,Figure 14
+Cape of Good Hope,destination,Europe,2023,calendar_year,2023-01-01,2023-12-31,0.0023,Figure 14
+Cape of Good Hope,destination,Europe,2024,calendar_year,2024-01-01,2024-12-31,0.6073,Figure 14
+Cape of Good Hope,destination,Europe,2025-H1,first_half,2025-01-01,2025-06-30,0.4892,Figure 14
+Cape of Good Hope,destination,United States,2020,calendar_year,2020-01-01,2020-12-31,0.3232,Figure 14
+Cape of Good Hope,destination,United States,2021,calendar_year,2021-01-01,2021-12-31,0.2823,Figure 14
+Cape of Good Hope,destination,United States,2022,calendar_year,2022-01-01,2022-12-31,0.2599,Figure 14
+Cape of Good Hope,destination,United States,2023,calendar_year,2023-01-01,2023-12-31,0.1698,Figure 14
+Cape of Good Hope,destination,United States,2024,calendar_year,2024-01-01,2024-12-31,0.2462,Figure 14
+Cape of Good Hope,destination,United States,2025-H1,first_half,2025-01-01,2025-06-30,0.1944,Figure 14
+Cape of Good Hope,destination,other,2020,calendar_year,2020-01-01,2020-12-31,0.4312,Figure 14
+Cape of Good Hope,destination,other,2021,calendar_year,2021-01-01,2021-12-31,0.3509,Figure 14
+Cape of Good Hope,destination,other,2022,calendar_year,2022-01-01,2022-12-31,0.2476,Figure 14
+Cape of Good Hope,destination,other,2023,calendar_year,2023-01-01,2023-12-31,0.1622,Figure 14
+Cape of Good Hope,destination,other,2024,calendar_year,2024-01-01,2024-12-31,0.1980,Figure 14
+Cape of Good Hope,destination,other,2025-H1,first_half,2025-01-01,2025-06-30,0.2325,Figure 14
