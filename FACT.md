@@ -1,6 +1,6 @@
 # Fact check: oil-chokepoints
 
-Claim (README "What stands out"): in the first half of 2025, 20.9 million b/d of oil went through the Strait of Hormuz, 20.3% of world petroleum and other liquids consumption (102.8 million b/d, EIA STEO February 2026), which EIA rounds to "about 20%"; 26% of seaborne oil trade (79.8 million b/d); 89% of the 14.7 million b/d of crude and condensate went to Asia; China took 5.4 million b/d, more than a third; 11.4 Bcf/d of LNG. Of the routes EIA covers only Malacca carried more oil (23.2 million b/d); Saudi Arabia, the UAE, Iraq and Kuwait supplied 58% of Malacca crude.
+Claim (README "What stands out"): in the first half of 2025, 20.9 million b/d of oil went through the Strait of Hormuz, 20.3% of world petroleum and other liquids consumption by our calculation, using a day-weighted average of 102.8 million b/d calculated from EIA's February 2026 STEO monthly data; EIA separately describes the share as "about 20%"; 26% of seaborne oil trade (79.8 million b/d); 89% of the 14.7 million b/d of crude and condensate went to Asia and Oceania (the EIA destination groups specified below); China took 5.4 million b/d, more than a third; 11.4 Bcf/d of LNG. Of the routes EIA covers only Malacca carried more oil (23.2 million b/d); Saudi Arabia, the UAE, Iraq and Kuwait supplied 58% of Malacca crude.
 
 Also in README: 264 rows in chokepoint-flows.csv, 636 in crude-by-origin-destination.csv, 4 in world-liquids-steo-feb2026.csv.
 

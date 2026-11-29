@@ -1,7 +1,7 @@
 {
   "name": "oil-chokepoints",
   "title": "Oil and LNG Flows Through World Maritime Chokepoints (EIA), 2020-2025",
-  "description": "How much oil and liquefied natural gas (LNG) passes through the world's maritime chokepoints, from the US Energy Information Administration's World Oil Transit Chokepoints analysis (edition last updated 3 March 2026): yearly flows from 2020 to the first half of 2025 through the Strait of Malacca, the Strait of Hormuz, the Suez Canal and SUMED Pipeline, the Bab el-Mandeb Strait, the Danish Straits (and Kiel Canal), the Turkish Straits (Bosporus and Dardanelles), the Panama Canal (fiscal years) and around the Cape of Good Hope, split into crude oil and condensate and petroleum products, with LNG where EIA gives it; crude oil flows by country of origin and destination for six of these routes; and world petroleum liquids supply and consumption from EIA's February 2026 Short-Term Energy Outlook, the edition the report uses. Oil in million barrels per day, LNG in billion cubic feet per day. Source: US Energy Information Administration (EIA).",
+  "description": "How much oil and liquefied natural gas (LNG) passes through the world's maritime chokepoints, from the US Energy Information Administration's World Oil Transit Chokepoints analysis (edition last updated 3 March 2026): average daily flows for 2020-2024 and the first half of 2025, with Panama Canal data for FY2020-FY2025 and Trans-Panama Pipeline data for calendar years 2020-2025, through the Strait of Malacca, the Strait of Hormuz, the Suez Canal and SUMED Pipeline, the Bab el-Mandeb Strait, the Danish Straits (and Kiel Canal), the Turkish Straits (Bosporus and Dardanelles), the Panama Canal (fiscal years) and around the Cape of Good Hope, split into crude oil and condensate and petroleum products, with LNG where EIA gives it; crude oil flows by country of origin and destination for six of these routes; and world petroleum liquids supply and consumption from EIA's February 2026 Short-Term Energy Outlook, the edition the report uses. Oil in million barrels per day, LNG in billion cubic feet per day. The main maritime series end in June 2025 and predate the 2026 disruption. Source: US Energy Information Administration (EIA).",
   "status": "structured",
   "licenses": [
     {
@@ -77,8 +77,8 @@
           { "name": "period_basis", "type": "string", "description": "calendar_year or first_half." },
           { "name": "period_start", "type": "date", "description": "First day of the period." },
           { "name": "period_end", "type": "date", "description": "Last day of the period." },
-          { "name": "world_supply_mbd", "type": "number", "description": "World total production of petroleum and other liquids (STEO series papr_world), million barrels per day: average of EIA's monthly values weighted by days in the month, calculated for this dataset. Rounded to one decimal it equals 'World total oil supply' in the chokepoints report's Table 1." },
-          { "name": "world_consumption_mbd", "type": "number", "description": "World total consumption of petroleum and other liquids (STEO series patc_world), million barrels per day: day-weighted average of EIA's monthly values, calculated for this dataset. This is the consumption EIA's report cites (STEO, February 2026) for Hormuz's share of world consumption." }
+          { "name": "world_supply_mbd", "type": "number", "description": "World total production of petroleum and other liquids (STEO series papr_world), million barrels per day: average of EIA's monthly values weighted by days in the month, calculated for this dataset. The unrounded day-weighted supply averages, rounded directly to one decimal, reproduce Table 1's 'World total oil supply'. Values in this CSV are rounded to three decimals; rounding these again can differ from Table 1 by 0.1 million b/d, as in 2023." },
+          { "name": "world_consumption_mbd", "type": "number", "description": "World total consumption of petroleum and other liquids (STEO series patc_world), million barrels per day: day-weighted average of EIA's monthly values, calculated for this dataset. These aggregates are our calculations from the STEO edition cited by EIA; EIA does not print this denominator or our 20.3% share for the first half of 2025." }
         ],
         "primaryKey": ["period"]
       }
@@ -87,12 +87,13 @@
   "views": [
     {
       "name": "chokepoint-oil-1h25",
-      "title": "Oil through world chokepoints, first half of 2025, million barrels per day",
+      "title": "Oil through selected world routes, first half of 2025: sums of rounded components, million barrels per day",
       "resources": ["chokepoint-flows"],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 320,
+        "title": { "text": "", "subtitle": "Components are independently rounded; stacked sums can differ from EIA's published totals by 0.1 million barrels per day.", "anchor": "start" },
         "transform": [
           { "filter": "datum.period == '2025-H1' && datum.product != 'total_oil' && datum.product != 'lng' && indexOf(['Strait of Malacca', 'Strait of Hormuz', 'Cape of Good Hope', 'Suez Canal and SUMED Pipeline', 'Danish Straits', 'Bab el-Mandeb Strait', 'Dardanelles Strait'], datum.route) >= 0" },
           { "calculate": "datum.product == 'crude_oil_and_condensate' ? 'Crude oil and condensate' : 'Petroleum products'", "as": "Product" }
