@@ -87,7 +87,7 @@
   "views": [
     {
       "name": "chokepoint-oil-1h25",
-      "title": "Oil through selected world routes, first half of 2025: sums of rounded components, million barrels per day",
+      "title": "Oil through the world’s main chokepoints, first half of 2025 (million barrels a day)",
       "resources": ["chokepoint-flows"],
       "specType": "vega-lite",
       "spec": {
