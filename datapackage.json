@@ -95,7 +95,7 @@
         "height": 320,
         "title": { "text": "", "subtitle": "Components are independently rounded; stacked sums can differ from EIA's published totals by 0.1 million barrels per day.", "anchor": "start" },
         "transform": [
-          { "filter": "datum.period == '2025-H1' && datum.product != 'total_oil' && datum.product != 'lng' && indexOf(['Strait of Malacca', 'Strait of Hormuz', 'Cape of Good Hope', 'Suez Canal and SUMED Pipeline', 'Danish Straits', 'Bab el-Mandeb Strait', 'Dardanelles Strait'], datum.route) >= 0" },
+          { "filter": "datum.period == '2025-H1' && datum.product != 'total_oil' && datum.product != 'lng' && indexof(['Strait of Malacca', 'Strait of Hormuz', 'Cape of Good Hope', 'Suez Canal and SUMED Pipeline', 'Danish Straits', 'Bab el-Mandeb Strait', 'Dardanelles Strait'], datum.route) >= 0" },
           { "calculate": "datum.product == 'crude_oil_and_condensate' ? 'Crude oil and condensate' : 'Petroleum products'", "as": "Product" }
         ],
         "mark": "bar",
