@@ -1,4 +1,4 @@
-Oil and LNG flows through major maritime chokepoints from EIA’s March 2026 analysis. Main maritime series cover 2020–June 2025; Panama Canal and pipeline series have different end dates. Frozen snapshot; these flows predate the 2026 disruption.
+Oil and LNG flows through major maritime chokepoints, oil in million barrels per day and LNG in billion cubic feet per day, from EIA’s March 2026 analysis. Main maritime series cover 2020–June 2025; Panama Canal and pipeline series have different end dates. Frozen snapshot.
 
 ## Coverage and sources
 
