@@ -1,7 +1,7 @@
 {
   "name": "oil-chokepoints",
-  "title": "Oil and LNG Flows Through World Maritime Chokepoints (EIA), 2020-2025",
-  "description": "How much oil and liquefied natural gas (LNG) passes through the world's maritime chokepoints, from the US Energy Information Administration's World Oil Transit Chokepoints analysis (edition last updated 3 March 2026): average daily flows for 2020-2024 and the first half of 2025, with Panama Canal data for FY2020-FY2025 and Trans-Panama Pipeline data for calendar years 2020-2025, through the Strait of Malacca, the Strait of Hormuz, the Suez Canal and SUMED Pipeline, the Bab el-Mandeb Strait, the Danish Straits (and Kiel Canal), the Turkish Straits (Bosporus and Dardanelles), the Panama Canal (fiscal years) and around the Cape of Good Hope, split into crude oil and condensate and petroleum products, with LNG where EIA gives it; crude oil flows by country of origin and destination for six of these routes; and world petroleum liquids supply and consumption from EIA's February 2026 Short-Term Energy Outlook, the edition the report uses. Oil in million barrels per day, LNG in billion cubic feet per day. The main maritime series end in June 2025 and predate the 2026 disruption. Source: US Energy Information Administration (EIA).",
+  "title": "Oil and LNG Flows Through Maritime Chokepoints (EIA)",
+  "description": "Oil and LNG flows through major maritime chokepoints from EIA’s March 2026 analysis. Main maritime series cover 2020–June 2025; Panama Canal and pipeline series have different end dates. Frozen snapshot; these flows predate the 2026 disruption.",
   "status": "structured",
   "licenses": [
     {
