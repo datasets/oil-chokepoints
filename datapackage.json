@@ -87,7 +87,8 @@
   "views": [
     {
       "name": "chokepoint-oil-1h25",
-      "title": "Oil through the world’s main chokepoints, first half of 2025 (million barrels a day)",
+      "title": "A fifth of the world's oil supply passes through the Strait of Hormuz",
+      "description": "Oil through the main chokepoints, first half of 2025, in million barrels a day.",
       "resources": ["chokepoint-flows"],
       "specType": "vega-lite",
       "spec": {
